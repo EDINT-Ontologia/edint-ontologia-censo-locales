@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix edintcom: <https://edint.es/def/censo-locales#> .
+@prefix old: <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial#> .
+@prefix schema: <http://schema.org/> .
+
+# Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial>
+# y la Ontología EDINT de Censo de Locales <https://edint.es/def/censo-locales>.
+# skos:exactMatch = mismo significado; skos:closeMatch = equivalente aproximado.
+# Los términos antiguos sin equivalente no aparecen aquí; están marcados como
+# owl:deprecated en el repositorio de la ontología antigua.
+
+<https://edint.es/def/censo-locales/alignments/ontologia-anterior>
+    rdfs:label "Alineamiento con la ontología anterior"@es , "Alignment with the previous ontology"@en ;
+    dcterms:source <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial> , <https://edint.es/def/censo-locales> ;
+    dcterms:created "2026-11-28"^^xsd:date .
+
+old:AgrupacionComercial skos:exactMatch edintcom:CommercialAggregation .
+old:LicenciaApertura skos:closeMatch edintcom:Permit .
+old:LocalComercial skos:closeMatch edintcom:CommercialSpace , edintcom:CommercialEntity .
+old:Terraza skos:exactMatch edintcom:Terrace .
+old:agrupacionComercial skos:exactMatch edintcom:belongsToCommercialAggregation .
+old:asociadaA skos:closeMatch edintcom:appliedTo .
+old:estadoTramitacion skos:exactMatch edintcom:hasCommercialPermitStatus .
+old:periodoFuncionamiento skos:exactMatch edintcom:hasTerracePeriod .
+old:seOtorgaA skos:exactMatch edintcom:issuedTo .
+old:tieneTerraza skos:exactMatch edintcom:hasTerrace .
+old:tipoActividadEconomica skos:closeMatch edintcom:hasCNAECode , edintcom:hasIAECode .
+old:tipoSituacion skos:exactMatch edintcom:hasCommercialSpaceStatus .
+old:aforo skos:closeMatch schema:maximumAttendeeCapacity .
+old:fechaAlta skos:closeMatch schema:startDate .
+old:fechaCese skos:closeMatch schema:endDate .
+old:numeroMesasAutorizadas skos:exactMatch edintcom:numberOfPermitedTables .
+old:numeroSillasAutorizadas skos:exactMatch edintcom:numberOfPermitedChairs .
+old:superficie skos:closeMatch schema:floorSize .

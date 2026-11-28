@@ -32,6 +32,16 @@ El repositorio debe contener (al menos) las siguientes carpetas
 | **requirements/** | Contiene todos los documentos utilizados para definir los requisitos de la ontología: ejemplos de datos, preguntas de competencia, requisitos funcionales, casos de uso, etc. |
 | **shapes/** | Contiene las restricciones SHACL utilizadas para validar datos respecto a la ontología.  |
 
+## Relación con ontologías anteriores (Relationship with previous ontologies)
+
+Esta ontología sustituye a la ontología `http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial`, desarrollada en el proyecto Ciudades Abiertas (repositorio [CiudadesAbiertas/vocab-comercio-censo-locales](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales)). La ontología anterior está deprecada: sus ficheros la marcan con `owl:deprecated` e indican, término a término, el término de esta ontología que lo sustituye (`dcterms:isReplacedBy`) o el más próximo (`rdfs:seeAlso`). Su URI se mantiene por compatibilidad, pero los datos nuevos deben usar esta ontología.
+
+Las correspondencias entre ambas ontologías están en [`alignments/ontologia-anterior.ttl`](alignments/ontologia-anterior.ttl) (`skos:exactMatch` para equivalencias exactas y `skos:closeMatch` para aproximadas).
+
+La ontología anterior se publicaba con la URI de tejido comercial (`http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial`).
+
+*This ontology supersedes the deprecated ontology `http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial`; the old one keeps its IRIs for backwards compatibility.*
+
 ## Mantenimiento y evolución (Maintenance and evolution)
 
 Para manejar las incidencias o mejoras sugeridas con respecto a la ontología, recomendamos seguir las guías proporcionadas en ([Issues Management](./ISSUES.md)) para generar una incidencia.
