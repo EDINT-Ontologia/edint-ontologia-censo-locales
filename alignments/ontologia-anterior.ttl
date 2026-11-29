@@ -32,6 +32,6 @@ old:tipoSituacion skos:exactMatch edintcom:hasCommercialSpaceStatus .
 old:aforo skos:closeMatch schema:maximumAttendeeCapacity .
 old:fechaAlta skos:closeMatch schema:startDate .
 old:fechaCese skos:closeMatch schema:endDate .
-old:numeroMesasAutorizadas skos:exactMatch edintcom:numberOfPermitedTables .
-old:numeroSillasAutorizadas skos:exactMatch edintcom:numberOfPermitedChairs .
+old:numeroMesasAutorizadas skos:exactMatch edintcom:numberOfPermittedTables .
+old:numeroSillasAutorizadas skos:exactMatch edintcom:numberOfPermittedChairs .
 old:superficie skos:closeMatch schema:floorSize .
