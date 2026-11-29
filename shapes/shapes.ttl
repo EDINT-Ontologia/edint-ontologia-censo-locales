@@ -578,15 +578,15 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
 
 <https://astrea.linkeddata.es/shapes#ca5b5dfd74a3a18200886346e45bf430> a sh:PropertyShape ;
     rdfs:label "It captures the maximum number of chairs an entity, especially a terrace, can have."@en,
-        "number of permited chairs"@en,
+        "number of permitted chairs"@en,
         "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es,
         "número de sillas autorizadas"@es ;
     sh:description "It captures the maximum number of chairs an entity, especially a terrace, can have."@en,
         "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es ;
-    sh:name "number of permited chairs"@en,
+    sh:name "number of permitted chairs"@en,
         "número de sillas autorizadas"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path :numberOfPermitedChairs .
+    sh:path :numberOfPermittedChairs .
 
 <https://astrea.linkeddata.es/shapes#d05b600487ed3ae5aa0906ce89e9a146> rdfs:label "It relates an entity, especially a commercial entity or permit, to a skos concept that is in the CNAE taxonomy."@en,
         "has CNAE code"@en,
@@ -644,15 +644,15 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
 
 <https://astrea.linkeddata.es/shapes#e18243fa16e23aa0f9ca8113ce57a9ae> a sh:PropertyShape ;
     rdfs:label "It captures the maximun number of tables an entity, especially a terrace, can have."@en,
-        "number of permited tables"@en,
+        "number of permitted tables"@en,
         "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es,
         "número de mesas autorizadas"@es ;
     sh:description "It captures the maximun number of tables an entity, especially a terrace, can have."@en,
         "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es ;
-    sh:name "number of permited tables"@en,
+    sh:name "number of permitted tables"@en,
         "número de mesas autorizadas"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path :numberOfPermitedTables .
+    sh:path :numberOfPermittedTables .
 
 <https://astrea.linkeddata.es/shapes#e30e67ada342f91e399e580a75f7d3c8> a sh:NodeShape ;
     rdfs:label "Parking"@en,
