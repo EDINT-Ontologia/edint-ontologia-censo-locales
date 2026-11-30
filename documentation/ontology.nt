@@ -29,6 +29,7 @@ _:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/censo-locales> <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial> .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/title> "EDINT Commercial Establishment Census Ontology"@en .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/title> "Ontología EDINT del Censo de Establecimientos Comerciales"@es .
 <https://edint.es/def/censo-locales> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintcom" .
@@ -137,6 +138,9 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Dirección Postal (esdir
 # 
 # http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -631,19 +635,19 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/censo-locales#maintenanceDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de mantenimiento"@es .
 <https://edint.es/def/censo-locales#maintenanceDate> <http://www.w3.org/2000/01/rdf-schema#label> "maintenance date"@en .
 # 
-# https://edint.es/def/censo-locales#numberOfPermitedChairs
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximum number of chairs an entity, especially a terrace, can have."@en .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "number of permited chairs"@en .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "número de sillas autorizadas"@es .
+# https://edint.es/def/censo-locales#numberOfPermittedChairs
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximum number of chairs an entity, especially a terrace, can have."@en .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "number of permitted chairs"@en .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "número de sillas autorizadas"@es .
 # 
-# https://edint.es/def/censo-locales#numberOfPermitedTables
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximun number of tables an entity, especially a terrace, can have."@en .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#label> "number of permited tables"@en .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#label> "número de mesas autorizadas"@es .
+# https://edint.es/def/censo-locales#numberOfPermittedTables
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximun number of tables an entity, especially a terrace, can have."@en .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#label> "number of permitted tables"@en .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#label> "número de mesas autorizadas"@es .
 # 
 # https://edint.es/def/censo-locales#public
 <https://edint.es/def/censo-locales#public> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .

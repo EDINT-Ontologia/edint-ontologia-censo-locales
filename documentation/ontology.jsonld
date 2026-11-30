@@ -452,6 +452,9 @@
   "@id" : "http://purl.org/dc/terms/publisher",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/replaces",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -1208,6 +1211,9 @@
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid6"
   } ],
+  "http://purl.org/dc/terms/replaces" : [ {
+    "@id" : "http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial"
+  } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
     "@value" : "EDINT Commercial Establishment Census Ontology"
@@ -1722,7 +1728,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://edint.es/def/censo-locales#numberOfPermitedChairs",
+  "@id" : "https://edint.es/def/censo-locales#numberOfPermittedChairs",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "es",
@@ -1733,13 +1739,13 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "number of permited chairs"
+    "@value" : "number of permitted chairs"
   }, {
     "@language" : "es",
     "@value" : "número de sillas autorizadas"
   } ]
 }, {
-  "@id" : "https://edint.es/def/censo-locales#numberOfPermitedTables",
+  "@id" : "https://edint.es/def/censo-locales#numberOfPermittedTables",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "es",
@@ -1750,7 +1756,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "number of permited tables"
+    "@value" : "number of permitted tables"
   }, {
     "@language" : "es",
     "@value" : "número de mesas autorizadas"

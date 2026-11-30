@@ -33,6 +33,7 @@
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
         <terms:publisher rdf:nodeID="genid6"/>
+        <terms:replaces rdf:resource="http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial"/>
         <terms:title xml:lang="en">EDINT Commercial Establishment Census Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT del Censo de Establecimientos Comerciales</terms:title>
         <vann:preferredNamespacePrefix>edintcom</vann:preferredNamespacePrefix>
@@ -241,6 +242,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/replaces -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/replaces"/>
     
 
 
@@ -1034,25 +1042,25 @@
     
 
 
-    <!-- https://edint.es/def/censo-locales#numberOfPermitedChairs -->
+    <!-- https://edint.es/def/censo-locales#numberOfPermittedChairs -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermitedChairs">
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermittedChairs">
         <rdfs:comment xml:lang="es">Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza.</rdfs:comment>
         <rdfs:comment xml:lang="en">It captures the maximum number of chairs an entity, especially a terrace, can have.</rdfs:comment>
-        <rdfs:label xml:lang="en">number of permited chairs</rdfs:label>
+        <rdfs:label xml:lang="en">number of permitted chairs</rdfs:label>
         <rdfs:label xml:lang="es">número de sillas autorizadas</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
-    <!-- https://edint.es/def/censo-locales#numberOfPermitedTables -->
+    <!-- https://edint.es/def/censo-locales#numberOfPermittedTables -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermitedTables">
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermittedTables">
         <rdfs:comment xml:lang="es">Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza.</rdfs:comment>
         <rdfs:comment xml:lang="en">It captures the maximun number of tables an entity, especially a terrace, can have.</rdfs:comment>
-        <rdfs:label xml:lang="en">number of permited tables</rdfs:label>
+        <rdfs:label xml:lang="en">number of permitted tables</rdfs:label>
         <rdfs:label xml:lang="es">número de mesas autorizadas</rdfs:label>
     </owl:DatatypeProperty>
     

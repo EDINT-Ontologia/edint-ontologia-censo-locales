@@ -24,6 +24,7 @@
                                       <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                       <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
                                       <http://purl.org/dc/terms/publisher> _:genid6 ;
+                                      <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial> ;
                                       <http://purl.org/dc/terms/title> "EDINT Commercial Establishment Census Ontology"@en ,
                                                                        "Ontología EDINT del Censo de Establecimientos Comerciales"@es ;
                                       <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintcom" ;
@@ -170,6 +171,10 @@ _:genid19 rdfs:label "Dirección Postal (esdir)"@es ,
 
 ###  http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/title
@@ -683,20 +688,20 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
                             "maintenance date"@en .
 
 
-###  https://edint.es/def/censo-locales#numberOfPermitedChairs
-:numberOfPermitedChairs rdf:type owl:DatatypeProperty ;
-                        rdfs:comment "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es ,
-                                     "It captures the maximum number of chairs an entity, especially a terrace, can have."@en ;
-                        rdfs:label "number of permited chairs"@en ,
-                                   "número de sillas autorizadas"@es .
+###  https://edint.es/def/censo-locales#numberOfPermittedChairs
+:numberOfPermittedChairs rdf:type owl:DatatypeProperty ;
+                         rdfs:comment "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es ,
+                                      "It captures the maximum number of chairs an entity, especially a terrace, can have."@en ;
+                         rdfs:label "number of permitted chairs"@en ,
+                                    "número de sillas autorizadas"@es .
 
 
-###  https://edint.es/def/censo-locales#numberOfPermitedTables
-:numberOfPermitedTables rdf:type owl:DatatypeProperty ;
-                        rdfs:comment "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es ,
-                                     "It captures the maximun number of tables an entity, especially a terrace, can have."@en ;
-                        rdfs:label "number of permited tables"@en ,
-                                   "número de mesas autorizadas"@es .
+###  https://edint.es/def/censo-locales#numberOfPermittedTables
+:numberOfPermittedTables rdf:type owl:DatatypeProperty ;
+                         rdfs:comment "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es ,
+                                      "It captures the maximun number of tables an entity, especially a terrace, can have."@en ;
+                         rdfs:label "number of permitted tables"@en ,
+                                    "número de mesas autorizadas"@es .
 
 
 ###  https://edint.es/def/censo-locales#public
