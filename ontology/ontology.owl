@@ -19,17 +19,18 @@
      xmlns:esadm="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#"
      xmlns:escjr="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#"
      xmlns:esdir="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#"
-     xmlns:esbici="http://vocab.linkeddata.es/datosabiertos/def/transporte/bicicleta-publica#"
      xmlns:s4bldg="http://w3id.org/def/saref4bldg#"
      xmlns:schema="https://schema.org/"
      xmlns:widoco="https://w3id.org/widoco/vocab#"
      xmlns:dcterms="http://purl.org/dc/terms/"
-     xmlns:esequip="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/equipamiento#"
      xmlns:schema1="http://schema.org/"
      xmlns:edintcom="https://edint.es/def/censo-locales#"
      xmlns:edintinf="https://edint.es/def/infraestructura#"
      xmlns:edintveh="https://edint.es/def/censo-vehiculos#"
+     xmlns:edintvehcom="https://edint.es/def/vehiculos-compartidos#"
+     xmlns:edinttraf="https://edint.es/def/vehiculos-compartidos/trafico#"
      xmlns:edintzone="https://edint.es/def/zona-regulatoria#">
+
     <owl:Ontology rdf:about="https://edint.es/def/censo-locales">
         <owl:versionIRI rdf:resource="https://edint.es/def/censo-locales/0.2.1"/>
         <dcterms:abstract xml:lang="es">El propósito de esta ontología es proporcionar un vocabulario común para la representación de las entidades y los datos principales relacionados con los establecimientos comerciales de un municipio, y sus licencias. También incluye las agrupaciones comerciales, como mercados y centros comerciales, y las terrazas asociadas a los establecimientos.</dcterms:abstract>
@@ -125,8 +126,8 @@
         </widoco:vocabularyLabel>
         <widoco:vocabularyLabel>
             <rdf:Description>
-                <rdfs:label xml:lang="en">Traffic (Ciudades Abiertas)</rdfs:label>
-                <rdfs:label xml:lang="es">Tráfico (Ciudades Abiertas)</rdfs:label>
+                <rdfs:label xml:lang="en">Traffic (edinttraf)</rdfs:label>
+                <rdfs:label xml:lang="es">Tráfico (edinttraf)</rdfs:label>
                 <widoco:vocabularyIRI rdf:resource="https://edint.es/def/trafico"/>
             </rdf:Description>
         </widoco:vocabularyLabel>
@@ -181,8 +182,8 @@
         </widoco:vocabularyLabel>
         <widoco:vocabularyLabel>
             <rdf:Description>
-                <rdfs:label xml:lang="es">Bicicleta Pública (Ciudades Abiertas)</rdfs:label>
-                <rdfs:label xml:lang="en">Public Bicycles (Ciudades Abiertas)</rdfs:label>
+                <rdfs:label xml:lang="es">Vehículos compartidos (edintvehcom)</rdfs:label>
+                <rdfs:label xml:lang="en">Shared vehicles (edintvehcom)</rdfs:label>
                 <widoco:vocabularyIRI rdf:resource="https://edint.es/def/vehiculos-compartidos"/>
             </rdf:Description>
         </widoco:vocabularyLabel>
