@@ -122,8 +122,9 @@
     sh:name "Facility"@en,
         "Equipamiento"@es ;
     sh:nodeKind sh:IRI ;
+    rdfs:isDefinedBy <https://edint.es/def/infraestructura> ;
     sh:property <https://astrea.linkeddata.es/shapes#edefab4c5a6c7f1298adbe7978c527d5> ;
-    sh:targetClass :Facility .
+    sh:targetClass <https://edint.es/def/infraestructura#Facility> .
 
 <https://astrea.linkeddata.es/shapes#10a3fdcc060f4121024e0517ec17032f> a sh:PropertyShape ;
     rdfs:label "It captures the file code of  an entity, especilly a permit."@en,
@@ -248,10 +249,11 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "Elemento de la infraestructura"@es ;
     sh:description "Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc."@en,
         "Representa el conjunto de todos los elementos de la infraestructura que generan movilidad y elementos urbanos tales como semáforos, señales viales, pilonas, etc."@es ;
+    rdfs:isDefinedBy <https://edint.es/def/infraestructura> ;
     sh:name "Infrastructure element"@en,
         "Elemento de la infraestructura"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass :InfrastructureElement .
+    sh:targetClass <https://edint.es/def/infraestructura#InfrastructureElement> .
 
 <https://astrea.linkeddata.es/shapes#2e9b54f9ea252c6f0ef4a90faed34b85> a sh:NodeShape ;
     rdfs:label "Ciudad" ;
@@ -321,13 +323,11 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:name "Urban element"@en,
         "Elemento urbano"@es ;
     sh:nodeKind sh:IRI ;
+    rdfs:isDefinedBy <https://edint.es/def/infraestructura> ;
     sh:property <https://astrea.linkeddata.es/shapes#97b4a25e185ef66727582b6ecb62c832>,
         <https://astrea.linkeddata.es/shapes#e0bb1b1af0648f0864f2ba613a6774ba> ;
-    sh:targetClass :UrbanElement .
+    sh:targetClass <https://edint.es/def/infraestructura#UrbanElement> .
 
-<https://astrea.linkeddata.es/shapes#62575fa4ac53110a1abe2df4748c2c7d> a sh:NodeShape ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass edintzone:CommercialZone .
 
 <https://astrea.linkeddata.es/shapes#642cdeb6abe9fc7e1f7ae276e5cf5fa6> a sh:PropertyShape ;
     sh:nodeKind sh:BlankNodeOrIRI ;
@@ -392,10 +392,6 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:nodeKind sh:IRI ;
     sh:targetClass schema:Organization .
 
-<https://astrea.linkeddata.es/shapes#7dc0ac502edab159cbebff01b8160fd3> a sh:NodeShape ;
-    rdfs:isDefinedBy edintzone: ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass edintzone:StreetVendingZone .
 
 <https://astrea.linkeddata.es/shapes#8059dc23114070f119f682246f4c75cd> rdfs:label "It relates an entity, especially a commercial permit, to a skos concept that is in the commercial permit status taxonomy."@en,
         "has commercial permit status"@en,
@@ -503,12 +499,12 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#ab94cb7be7a93617a4d257494047f5f6> a sh:NodeShape ;
-    rdfs:label "Estación de bicicletas"@es ;
-    rdfs:isDefinedBy <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> ;
-    sh:description "Lugar donde se puede tanto dejar como recoger las bicicletas. Está compuesto de anclajes"@es ;
-    sh:name "Estación de bicicletas"@es ;
+    rdfs:label "Estación de vehículos compartidos"@es ;
+    rdfs:isDefinedBy <https://edint.es/def/vehiculos-compartidos> ;
+    sh:description "Lugar donde se puede tanto dejar como recoger los vehículos compartidos. Está compuesto de anclajes."@es ;
+    sh:name "Estación de vehículos compartidos"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> .
+    sh:targetClass <https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> .
 
 <https://astrea.linkeddata.es/shapes#aef1a78016b3598e01dd7671934b50b4> a sh:NodeShape ;
     rdfs:isDefinedBy skos: ;
@@ -535,10 +531,6 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :locatedInZone .
 
-<https://astrea.linkeddata.es/shapes#b7a6ea9f6fa685a6e89b606a88e65c16> a sh:NodeShape ;
-    rdfs:isDefinedBy edintzone: ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass edintzone:LeisureZone .
 
 <https://astrea.linkeddata.es/shapes#bc932b27791d8ff7bbf859642c6d8478> a sh:NodeShape ;
     rdfs:label "Terrace"@en,
@@ -564,17 +556,17 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
     sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#c91a2fd84c60bb353d8e5b8980436faf> a sh:NodeShape ;
-    rdfs:label "Section of Track"@en,
+    rdfs:label "Street section"@en,
         "Tramo"@es ;
-    rdfs:isDefinedBy <http://vocab.ciudadesabiertas.es/def/transporte/trafico> ;
-    sh:description "Section/s of a Track defined by a starting and an ending Point."@en,
-        "Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías"@es ;
-    sh:name "Section of Track"@en,
+    rdfs:isDefinedBy <https://edint.es/def/trafico> ;
+    sh:description "Section/s defined by a starting and an ending point that can belong to one or more streets."@en,
+        "Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías."@es ;
+    sh:name "Street section"@en,
         "Tramo"@es ;
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#8fea475f750fcf971c3f15daf1222a04>,
         <https://astrea.linkeddata.es/shapes#c0460470a80f69889bd44d92680cba1d> ;
-    sh:targetClass <http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> .
+    sh:targetClass <https://edint.es/def/trafico#StreetSection> .
 
 <https://astrea.linkeddata.es/shapes#ca5b5dfd74a3a18200886346e45bf430> a sh:PropertyShape ;
     rdfs:label "It captures the maximum number of chairs an entity, especially a terrace, can have."@en,
@@ -637,10 +629,6 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
         :CommercialEntity,
         schema:Organization .
 
-<https://astrea.linkeddata.es/shapes#dd2df380c41dce9bf6b872ff380aa9be> a sh:NodeShape ;
-    rdfs:isDefinedBy edintzone: ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass edintzone:EconomicInterestZone .
 
 <https://astrea.linkeddata.es/shapes#e18243fa16e23aa0f9ca8113ce57a9ae> a sh:PropertyShape ;
     rdfs:label "It captures the maximun number of tables an entity, especially a terrace, can have."@en,
@@ -678,10 +666,6 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
     sh:nodeKind sh:IRI ;
     sh:targetClass edintzone:RegulatedZone .
 
-<https://astrea.linkeddata.es/shapes#f800d5188877fc1dc472542d1bb189c0> a sh:NodeShape ;
-    rdfs:isDefinedBy edintzone: ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass edintzone:IndustrialZone .
 
 <https://astrea.linkeddata.es/shapes#f82e3134847c8a4c0b91b33ed45ee8af> a sh:NodeShape ;
     rdfs:label "Commercial space"@en,
@@ -758,17 +742,17 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 
 <https://astrea.linkeddata.es/shapes#8fea475f750fcf971c3f15daf1222a04> a sh:PropertyShape ;
     rdfs:label "Relationship of the section with the point where it starts."@en,
-        "Section start"@en,
-        "Inicio del Tramo"@es,
+        "Start of section"@en,
+        "Inicio del tramo"@es,
         "Relación del tramo con el lugar donde se inicia el tramo."@es ;
-    rdfs:isDefinedBy <http://vocab.ciudadesabiertas.es/def/transporte/trafico> ;
+    rdfs:isDefinedBy <https://edint.es/def/trafico> ;
     sh:class <http://www.opengis.net/ont/sf#Point> ;
     sh:description "Relationship of the section with the point where it starts."@en,
         "Relación del tramo con el lugar donde se inicia el tramo."@es ;
     sh:maxCount 1 ;
-    sh:name "Section start"@en,
-        "Inicio del Tramo"@es ;
-    sh:path <http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> .
+    sh:name "Start of section"@en,
+        "Inicio del tramo"@es ;
+    sh:path <https://edint.es/def/trafico#startOfSection> .
 
 <https://astrea.linkeddata.es/shapes#96ce92d8193727802fa4a189ada10ca4> a sh:PropertyShape ;
     sh:hasValue <http://www.geonames.org/ontology#R> ;
@@ -791,17 +775,17 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 
 <https://astrea.linkeddata.es/shapes#c0460470a80f69889bd44d92680cba1d> a sh:PropertyShape ;
     rdfs:label "Relationship of the section with the point where it ends."@en,
-        "Section end"@en,
-        "Fin del Tramo"@es,
+        "End of section"@en,
+        "Fin del tramo"@es,
         "Relación del tramo con el lugar donde finaliza el tramo."@es ;
-    rdfs:isDefinedBy <http://vocab.ciudadesabiertas.es/def/transporte/trafico> ;
+    rdfs:isDefinedBy <https://edint.es/def/trafico> ;
     sh:class <http://www.opengis.net/ont/sf#Point> ;
     sh:description "Relationship of the section with the point where it ends."@en,
         "Relación del tramo con el lugar donde finaliza el tramo."@es ;
     sh:maxCount 1 ;
     sh:name "Section end"@en,
         "Fin del Tramo"@es ;
-    sh:path <http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> .
+    sh:path <https://edint.es/def/trafico#endOfSection> .
 
 <https://astrea.linkeddata.es/shapes#c178cd0fa2ad8fe024ff43f0d6ccb895> sh:class escjr:Via .
 
