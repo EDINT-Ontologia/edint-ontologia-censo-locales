@@ -139,9 +139,9 @@
     sh:path :fileCode .
 
 <https://astrea.linkeddata.es/shapes#1575564642464e80e97295a811250927> a sh:PropertyShape ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/maximumAttendeeCapacity> .
+    sh:path <https://schema.org/maximumAttendeeCapacity> .
 
 <https://astrea.linkeddata.es/shapes#163744438032c52e32bf3c7c8bb195e8> a sh:NodeShape ;
     rdfs:isDefinedBy <http://www.opengis.net/ont/sf#> ;
@@ -153,11 +153,11 @@
 <https://astrea.linkeddata.es/shapes#17790ee25a1fe29855c6df308eb1f5ed> a sh:NodeShape ;
     rdfs:label "Person"@en,
         "Persona"@es ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:name "Person"@en,
         "Persona"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Person> .
+    sh:targetClass <https://schema.org/Person> .
 
 <https://astrea.linkeddata.es/shapes#182be95c6a26b0becc19dc60823e0feb> rdfs:label "It relates an entity, especially a terrace, to a skos concept that is in the terrace period taxonomy."@en,
         "has terrace period"@en,
@@ -195,14 +195,14 @@
         "start date"@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de inicio"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The start date and time of the item (in ISO 8601 date format)."@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es ;
     sh:name "start date"@en,
         "fecha de inicio"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/startDate> ;
+    sh:path <https://schema.org/startDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#1edec7068d03129d92604b36356d00db> sh:nodeKind sh:Literal .
@@ -212,14 +212,14 @@
         "end date"@en,
         "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de finalización"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The end date and time of the item (in ISO 8601 date format)."@en,
         "end date"@en,
         "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es ;
     sh:name "fecha de finalización"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/endDate> ;
+    sh:path <https://schema.org/endDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#2532894d090d3f1667f7f7b6da65df98> a sh:PropertyShape ;
@@ -274,9 +274,9 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#33888619b5da8a458aa203983a2aaf9a> a sh:PropertyShape ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/floorSize> .
+    sh:path <https://schema.org/floorSize> .
 
 <https://astrea.linkeddata.es/shapes#4411e126bb83c2bcc70327bb7077b93b> a sh:NodeShape ;
     rdfs:label "Permit"@en,
@@ -625,7 +625,7 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
     sh:name "Commercial entity"@en,
         "Entidad comercial"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Person>,
+    sh:targetClass <https://schema.org/Person>,
         :CommercialEntity,
         schema:Organization .
 
@@ -703,7 +703,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 <https://astrea.linkeddata.es/shapes#fea714d8c045434e5f46b5eb0696935c> a sh:PropertyShape ;
     sh:class esdir:DireccionPostal ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path <http://schema.org/address> .
+    sh:path <https://schema.org/address> .
 
 <https://astrea.linkeddata.es/shapes#ffeaf0d3664c31215f614a64f5bb45a5> a sh:NodeShape ;
     rdfs:isDefinedBy skos: ;
@@ -808,14 +808,14 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "opening hours"@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es,
         "horario de apertura"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:string ;
     sh:description "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es ;
     sh:name "opening hours"@en,
         "horario de apertura"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/openingHours> ;
+    sh:path <https://schema.org/openingHours> ;
     sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#fea379c748c9dad4793c340bbcb92040> a sh:PropertyShape ;

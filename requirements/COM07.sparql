@@ -2,7 +2,7 @@
 # COM07: ¿Qué licencias de actividad están asociadas a cada comercio?
 
 PREFIX edintcom: <https://edint.es/def/censo-locales#>
-PREFIX schema:   <http://schema.org/>
+PREFIX schema:   <https://schema.org/>
 PREFIX dcterms:  <http://purl.org/dc/terms/>
 PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>

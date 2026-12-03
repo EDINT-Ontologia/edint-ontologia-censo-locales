@@ -1,7 +1,7 @@
 prefixes:
   ex: "https://example.org/id/"
   edintcom: "https://edint.es/def/censo-locales#"
-  schema: "http://schema.org/"
+  schema: "https://schema.org/"
   dcterms: "http://purl.org/dc/terms/"
   xsd: "http://www.w3.org/2001/XMLSchema#"
   edintterper: "https://edint.es/kos/TerracePeriod/"

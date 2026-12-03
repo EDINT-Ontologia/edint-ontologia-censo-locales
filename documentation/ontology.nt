@@ -151,12 +151,6 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Traffic (edinttraf)"@en 
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
-# http://schema.org/domainIncludes
-<http://schema.org/domainIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-# 
-# http://schema.org/rangeIncludes
-<http://schema.org/rangeIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-# 
 # http://www.w3.org/2002/07/owl#versionIRI
 <http://www.w3.org/2002/07/owl#versionIRI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
@@ -187,8 +181,14 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Traffic (edinttraf)"@en 
 # https://schema.org/creativeWorkStatus
 <https://schema.org/creativeWorkStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# https://schema.org/domainIncludes
+<https://schema.org/domainIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # https://schema.org/funding
 <https://schema.org/funding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/rangeIncludes
+<https://schema.org/rangeIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # https://w3id.org/mod#createdWith
 <https://w3id.org/mod#createdWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -234,10 +234,6 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Traffic (edinttraf)"@en 
 # #
 # #################################################################
 # 
-# 
-# http://schema.org/address
-<http://schema.org/address> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://schema.org/address> <http://www.w3.org/2000/01/rdf-schema#range> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> .
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -525,6 +521,10 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/zona-regulatoria/hasRegulatedZoneType> <http://www.w3.org/2000/01/rdf-schema#label> "has regulated zone type"@en .
 <https://edint.es/def/zona-regulatoria/hasRegulatedZoneType> <http://www.w3.org/2000/01/rdf-schema#label> "tiene tipo de zona regulada"@es .
 # 
+# https://schema.org/address
+<https://schema.org/address> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://schema.org/address> <http://www.w3.org/2000/01/rdf-schema#range> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> .
+# 
 # 
 # 
 # #################################################################
@@ -542,42 +542,6 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/dc/terms/> .
 <http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#label> "identificador"@es .
 <http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#label> "identifier"@en .
-# 
-# http://schema.org/endDate
-<http://schema.org/endDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The end date and time of the item (in ISO 8601 date format)."@en .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "end date"@en .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org> .
-<http://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de finalización"@es .
-# 
-# http://schema.org/floorSize
-<http://schema.org/floorSize> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/floorSize> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
-# 
-# http://schema.org/maximumAttendeeCapacity
-<http://schema.org/maximumAttendeeCapacity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
-# 
-# http://schema.org/openingHours
-<http://schema.org/openingHours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/infraestructura#Facility> .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org> .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#label> "horario de apertura"@es .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#label> "opening hours"@en .
-# 
-# http://schema.org/startDate
-<http://schema.org/startDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#comment> "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The start date and time of the item (in ISO 8601 date format)."@en .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org> .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de inicio"@es .
-<http://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#label> "start date"@en .
 # 
 # http://www.w3.org/2006/time#inXSDgYearMonth
 <http://www.w3.org/2006/time#inXSDgYearMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -657,6 +621,42 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/censo-locales#public> <http://www.w3.org/2000/01/rdf-schema#label> "public"@en .
 <https://edint.es/def/censo-locales#public> <http://www.w3.org/2000/01/rdf-schema#label> "público"@es .
 # 
+# https://schema.org/endDate
+<https://schema.org/endDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The end date and time of the item (in ISO 8601 date format)."@en .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "end date"@en .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org> .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de finalización"@es .
+# 
+# https://schema.org/floorSize
+<https://schema.org/floorSize> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://schema.org/floorSize> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
+# 
+# https://schema.org/maximumAttendeeCapacity
+<https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
+# 
+# https://schema.org/openingHours
+<https://schema.org/openingHours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/infraestructura#Facility> .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org> .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#label> "horario de apertura"@es .
+<https://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#label> "opening hours"@en .
+# 
+# https://schema.org/startDate
+<https://schema.org/startDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#comment> "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The start date and time of the item (in ISO 8601 date format)."@en .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org> .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de inicio"@es .
+<https://schema.org/startDate> <http://www.w3.org/2000/01/rdf-schema#label> "start date"@en .
+# 
 # 
 # 
 # #################################################################
@@ -665,12 +665,6 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 # #
 # #################################################################
 # 
-# 
-# http://schema.org/Person
-<http://schema.org/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
-<http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person"@en .
-<http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Persona"@es .
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -796,9 +790,9 @@ _:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 _:genid54 <http://www.w3.org/2002/07/owl#unionOf> _:genid56 .
 _:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid55 .
 _:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://schema.org/Organization> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://schema.org/Person> .
 _:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://schema.org/Person> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://schema.org/Organization> .
 _:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://edint.es/def/censo-locales#CommercialEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "Person and/or organization that plays an economic activity and that is assigned the permit of a commercial space."@en .
@@ -881,6 +875,12 @@ _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "Una organización como una escuela, una ONG, una corporación, un club, etc."@es .
 <https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organización"@es .
 <https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
+# 
+# https://schema.org/Person
+<https://schema.org/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
+<https://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person"@en .
+<https://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Persona"@es .
 # 
 # 
 # 

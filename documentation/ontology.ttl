@@ -189,14 +189,6 @@ _:genid19 rdfs:label "Traffic (edinttraf)"@en ,
 <http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
 
 
-###  http://schema.org/domainIncludes
-<http://schema.org/domainIncludes> rdf:type owl:AnnotationProperty .
-
-
-###  http://schema.org/rangeIncludes
-<http://schema.org/rangeIncludes> rdf:type owl:AnnotationProperty .
-
-
 ###  http://www.w3.org/2002/07/owl#versionIRI
 owl:versionIRI rdf:type owl:AnnotationProperty .
 
@@ -237,8 +229,16 @@ owl:versionInfo rdf:type owl:AnnotationProperty .
 <https://schema.org/creativeWorkStatus> rdf:type owl:AnnotationProperty .
 
 
+###  https://schema.org/domainIncludes
+<https://schema.org/domainIncludes> rdf:type owl:AnnotationProperty .
+
+
 ###  https://schema.org/funding
 <https://schema.org/funding> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/rangeIncludes
+<https://schema.org/rangeIncludes> rdf:type owl:AnnotationProperty .
 
 
 ###  https://w3id.org/mod#createdWith
@@ -284,11 +284,6 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
 #################################################################
 #    Object Properties
 #################################################################
-
-###  http://schema.org/address
-<http://schema.org/address> rdf:type owl:ObjectProperty ;
-                            rdfs:range <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> .
-
 
 ###  http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio> rdf:type owl:ObjectProperty ;
@@ -571,6 +566,11 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
                                                                         "tiene tipo de zona regulada"@es .
 
 
+###  https://schema.org/address
+<https://schema.org/address> rdf:type owl:ObjectProperty ;
+                             rdfs:range <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> .
+
+
 #################################################################
 #    Data properties
 #################################################################
@@ -583,47 +583,6 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
                                       rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
                                       rdfs:label "identificador"@es ,
                                                  "identifier"@en .
-
-
-###  http://schema.org/endDate
-<http://schema.org/endDate> rdf:type owl:DatatypeProperty ;
-                            rdfs:range xsd:dateTime ;
-                            rdfs:comment "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es ,
-                                         "The end date and time of the item (in ISO 8601 date format)."@en ,
-                                         "end date"@en ;
-                            rdfs:isDefinedBy <http://schema.org> ;
-                            rdfs:label "fecha de finalización"@es .
-
-
-###  http://schema.org/floorSize
-<http://schema.org/floorSize> rdf:type owl:DatatypeProperty ;
-                              rdfs:isDefinedBy <http://schema.org/> .
-
-
-###  http://schema.org/maximumAttendeeCapacity
-<http://schema.org/maximumAttendeeCapacity> rdf:type owl:DatatypeProperty ;
-                                            rdfs:isDefinedBy <http://schema.org/> .
-
-
-###  http://schema.org/openingHours
-<http://schema.org/openingHours> rdf:type owl:DatatypeProperty ;
-                                 rdfs:domain <https://edint.es/def/infraestructura#Facility> ;
-                                 rdfs:range xsd:string ;
-                                 rdfs:comment "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es ,
-                                              "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en ;
-                                 rdfs:isDefinedBy <http://schema.org> ;
-                                 rdfs:label "horario de apertura"@es ,
-                                            "opening hours"@en .
-
-
-###  http://schema.org/startDate
-<http://schema.org/startDate> rdf:type owl:DatatypeProperty ;
-                              rdfs:range xsd:dateTime ;
-                              rdfs:comment "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es ,
-                                           "The start date and time of the item (in ISO 8601 date format)."@en ;
-                              rdfs:isDefinedBy <http://schema.org> ;
-                              rdfs:label "fecha de inicio"@es ,
-                                         "start date"@en .
 
 
 ###  http://www.w3.org/2006/time#inXSDgYearMonth
@@ -713,16 +672,50 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
                    "público"@es .
 
 
+###  https://schema.org/endDate
+<https://schema.org/endDate> rdf:type owl:DatatypeProperty ;
+                             rdfs:range xsd:dateTime ;
+                             rdfs:comment "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es ,
+                                          "The end date and time of the item (in ISO 8601 date format)."@en ,
+                                          "end date"@en ;
+                             rdfs:isDefinedBy <https://schema.org> ;
+                             rdfs:label "fecha de finalización"@es .
+
+
+###  https://schema.org/floorSize
+<https://schema.org/floorSize> rdf:type owl:DatatypeProperty ;
+                               rdfs:isDefinedBy <https://schema.org/> .
+
+
+###  https://schema.org/maximumAttendeeCapacity
+<https://schema.org/maximumAttendeeCapacity> rdf:type owl:DatatypeProperty ;
+                                             rdfs:isDefinedBy <https://schema.org/> .
+
+
+###  https://schema.org/openingHours
+<https://schema.org/openingHours> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <https://edint.es/def/infraestructura#Facility> ;
+                                  rdfs:range xsd:string ;
+                                  rdfs:comment "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es ,
+                                               "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en ;
+                                  rdfs:isDefinedBy <https://schema.org> ;
+                                  rdfs:label "horario de apertura"@es ,
+                                             "opening hours"@en .
+
+
+###  https://schema.org/startDate
+<https://schema.org/startDate> rdf:type owl:DatatypeProperty ;
+                               rdfs:range xsd:dateTime ;
+                               rdfs:comment "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es ,
+                                            "The start date and time of the item (in ISO 8601 date format)."@en ;
+                               rdfs:isDefinedBy <https://schema.org> ;
+                               rdfs:label "fecha de inicio"@es ,
+                                          "start date"@en .
+
+
 #################################################################
 #    Classes
 #################################################################
-
-###  http://schema.org/Person
-<http://schema.org/Person> rdf:type owl:Class ;
-                           rdfs:isDefinedBy <http://schema.org/> ;
-                           rdfs:label "Person"@en ,
-                                      "Persona"@es .
-
 
 ###  http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> rdf:type owl:Class ;
@@ -871,8 +864,8 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
 ###  https://edint.es/def/censo-locales#CommercialEntity
 :CommercialEntity rdf:type owl:Class ;
                   owl:equivalentClass [ rdf:type owl:Class ;
-                                        owl:unionOf ( <http://schema.org/Person>
-                                                      <https://schema.org/Organization>
+                                        owl:unionOf ( <https://schema.org/Organization>
+                                                      <https://schema.org/Person>
                                                     )
                                       ] ;
                   rdfs:comment "Person and/or organization that plays an economic activity and that is assigned the permit of a commercial space."@en ,
@@ -965,6 +958,13 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
                                                "Una organización como una escuela, una ONG, una corporación, un club, etc."@es ;
                                   rdfs:label "Organización"@es ,
                                              "Organization"@en .
+
+
+###  https://schema.org/Person
+<https://schema.org/Person> rdf:type owl:Class ;
+                            rdfs:isDefinedBy <https://schema.org/> ;
+                            rdfs:label "Person"@en ,
+                                       "Persona"@es .
 
 
 #################################################################

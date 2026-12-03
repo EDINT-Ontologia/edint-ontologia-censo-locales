@@ -288,7 +288,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </pre></div>
 </div></section><section class="file-card" id="COM03_sparql"><div class="file-header">COM03.sparql</div><div class="query-block"><span class="query-title">COM03: ¿En qué estado están los comercios de una división administrativa concreta en un momento dado?<br>El estado del comercio en una fecha concreta se considera válido si existe una licencia aplicada al espacio comercial vigente en esa fecha.</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">edintinf</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/infraestructura#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
 
@@ -349,7 +349,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </div></section><section class="file-card" id="COM05_sparql"><div class="file-header">COM05.sparql</div><div class="query-block"><span class="query-title">COM05: ¿Cuántos comercios han abierto o cerrado en un periodo concreto en un distrito determinado?</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">edintinf</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/infraestructura#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">esadm</span><span class="p">:</span>    <span class="nl">&lt;http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
 
 <span class="k">SELECT</span>
@@ -388,7 +388,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </div></section><section class="file-card" id="COM06_sparql"><div class="file-header">COM06.sparql</div><div class="query-block"><span class="query-title">COM06: ¿Qué zonas presentan mayor tasa de altas y bajas comerciales?<br>Considerando zona como distrito adeministrativo</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">edintinf</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/infraestructura#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">esadm</span><span class="p">:</span>    <span class="nl">&lt;http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
 
@@ -441,7 +441,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 <span class="k">ORDER BY</span> <span class="k">DESC</span><span class="p">(</span><span class="nv">?turnover</span><span class="p">)</span>
 </pre></div>
 </div></section><section class="file-card" id="COM07_sparql"><div class="file-header">COM07.sparql</div><div class="query-block"><span class="query-title">COM07: ¿Qué licencias de actividad están asociadas a cada comercio?</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">dcterms</span><span class="p">:</span>  <span class="nl">&lt;http://purl.org/dc/terms/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">skos</span><span class="p">:</span> <span class="nl">&lt;http://www.w3.org/2004/02/skos/core#&gt;</span>
@@ -493,7 +493,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </pre></div>
 </div></section><section class="file-card" id="COM08_sparql"><div class="file-header">COM08.sparql</div><div class="query-block"><span class="query-title">COM08: ¿Qué tipo de licencias (APCAL, DRAACT, CAMTI, etc.) predominan en una zona?</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">edintinf</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/infraestructura#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
 
@@ -529,7 +529,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 <span class="k">ORDER BY</span> <span class="k">DESC</span><span class="p">(</span><span class="nv">?numLicenciasVigentes</span><span class="p">)</span>
 </pre></div>
 </div></section><section class="file-card" id="COM09_sparql"><div class="file-header">COM09.sparql</div><div class="query-block"><span class="query-title">COM09: ¿Qué licencias están en tramitación, concedidas o denegadas en un periodo determinado?</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">skos</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2004/02/skos/core#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
@@ -565,7 +565,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 <span class="k">ORDER BY</span> <span class="nv">?permitStatusLabel</span> <span class="nv">?startDate</span>
 </pre></div>
 </div></section><section class="file-card" id="COM10_sparql"><div class="file-header">COM10.sparql</div><div class="query-block"><span class="query-title">COM10: ¿Qué establecimientos comerciales disponen de autorización de ocupación de vía pública?<br>Hay que tener en cuenta se puede tratar de establecimientos que sean quioscos (y tengan licencia sin caducar) o de establecimientos que tengan terraza con licencia sin caducar</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">skos</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2004/02/skos/core#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>
@@ -716,7 +716,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </pre></div>
 </div></section><section class="file-card" id="COM13_sparql"><div class="file-header">COM13.sparql</div><div class="query-block"><span class="query-title">COM13: ¿Qué actividades comerciales existen en una zona determinada?<br>Sin tener en cuenta posibles correspondencias entre códigos CNAE e IAE</span><div class="sparql-code"><pre><span></span><span class="k">PREFIX</span> <span class="nn">edintcom</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/censo-locales#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">edintinf</span><span class="p">:</span> <span class="nl">&lt;https://edint.es/def/infraestructura#&gt;</span>
-<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;http://schema.org/&gt;</span>
+<span class="k">PREFIX</span> <span class="nn">schema</span><span class="p">:</span>   <span class="nl">&lt;https://schema.org/&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">skos</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2004/02/skos/core#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">rdfs</span><span class="p">:</span>     <span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span>
 <span class="k">PREFIX</span> <span class="nn">xsd</span><span class="p">:</span>      <span class="nl">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span>

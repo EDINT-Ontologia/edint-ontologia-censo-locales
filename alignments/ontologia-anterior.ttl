@@ -4,7 +4,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix edintcom: <https://edint.es/def/censo-locales#> .
 @prefix old: <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial#> .
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 
 # Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial>
 # y la Ontología EDINT de Censo de Locales <https://edint.es/def/censo-locales>.

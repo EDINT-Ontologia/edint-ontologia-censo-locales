@@ -1,6 +1,6 @@
 @prefix ex: <https://example.org/id/>.
 @prefix edintcom: <https://edint.es/def/censo-locales#>.
-@prefix schema: <http://schema.org/>.
+@prefix schema: <https://schema.org/>.
 @prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
 @prefix edintterper: <https://edint.es/kos/TerracePeriod/>.
