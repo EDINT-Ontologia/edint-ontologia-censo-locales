@@ -33,6 +33,7 @@
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
         <terms:publisher rdf:nodeID="genid6"/>
+        <terms:replaces rdf:resource="http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial"/>
         <terms:title xml:lang="en">EDINT Commercial Establishment Census Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT del Censo de Establecimientos Comerciales</terms:title>
         <vann:preferredNamespacePrefix>edintcom</vann:preferredNamespacePrefix>
@@ -63,23 +64,23 @@
         <vocab:vocabularyLabel rdf:nodeID="genid19"/>
     </owl:Ontology>
     <rdf:Description rdf:nodeID="genid1">
-        <foaf:name>Socorro Bernardos</foaf:name>
+        <foaf:name>Daniel Doña</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid2">
-        <foaf:name>Oscar Corcho</foaf:name>
-        <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid3">
-        <foaf:name>Lucía Sánchez</foaf:name>
-        <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid4">
         <foaf:name>Edna Ruckhaus</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
+    <rdf:Description rdf:nodeID="genid3">
+        <foaf:name>Oscar Corcho</foaf:name>
+        <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid4">
+        <foaf:name>Socorro Bernardos</foaf:name>
+        <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
+    </rdf:Description>
     <rdf:Description rdf:nodeID="genid5">
-        <foaf:name>Daniel Doña</foaf:name>
+        <foaf:name>Lucía Sánchez</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid6">
@@ -88,59 +89,59 @@
         <schema:affiliation>Federación Española de Municipios y Provincias</schema:affiliation>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid7">
-        <rdfs:label xml:lang="en">Regulated Zones (edintzone)</rdfs:label>
-        <rdfs:label xml:lang="es">Zonas Regulatorias (edintzone)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/zona-regulatoria"/>
+        <rdfs:label xml:lang="en">Shared vehicles (edintvehcom)</rdfs:label>
+        <rdfs:label xml:lang="es">Vehículos compartidos (edintvehcom)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/vehiculos-compartidos"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid8">
-        <rdfs:label xml:lang="es">Infraestructura (edintinf)</rdfs:label>
-        <rdfs:label xml:lang="en">Infrastructure (edintinf)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/infraestructura"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid9">
-        <rdfs:label xml:lang="en">GeoSPARQL</rdfs:label>
-        <rdfs:label xml:lang="es">GeoSPARQL</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://www.opengis.net/ont/geosparql"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid10">
-        <rdfs:label xml:lang="es">Aparcamiento (edintapar)</rdfs:label>
-        <rdfs:label xml:lang="en">Parking (edintapar)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/aparcamiento"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid11">
-        <rdfs:label xml:lang="en">geo_core (IGN)</rdfs:label>
-        <rdfs:label xml:lang="es">geo_core (IGN)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://datos.ign.es/def/geo_core"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid12">
         <rdfs:label xml:lang="en">OWL-Time</rdfs:label>
         <rdfs:label xml:lang="es">OWL-Time</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://www.w3.org/2006/time"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid13">
+    <rdf:Description rdf:nodeID="genid9">
         <rdfs:label xml:lang="en">OGC Simple Features</rdfs:label>
         <rdfs:label xml:lang="es">OGC Simple Features</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://www.opengis.net/ont/sf"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid14">
-        <rdfs:label xml:lang="es">Callejero (escjr)</rdfs:label>
-        <rdfs:label xml:lang="en">Street catalogue (escjr)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero"/>
+    <rdf:Description rdf:nodeID="genid10">
+        <rdfs:label xml:lang="en">geo_core (IGN)</rdfs:label>
+        <rdfs:label xml:lang="es">geo_core (IGN)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://datos.ign.es/def/geo_core"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid15">
+    <rdf:Description rdf:nodeID="genid11">
+        <rdfs:label xml:lang="es">Aparcamiento (edintapar)</rdfs:label>
+        <rdfs:label xml:lang="en">Parking (edintapar)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/aparcamiento"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid12">
+        <rdfs:label xml:lang="es">Infraestructura (edintinf)</rdfs:label>
+        <rdfs:label xml:lang="en">Infrastructure (edintinf)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/infraestructura"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid13">
+        <rdfs:label xml:lang="en">GeoSPARQL</rdfs:label>
+        <rdfs:label xml:lang="es">GeoSPARQL</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://www.opengis.net/ont/geosparql"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid14">
         <rdfs:label xml:lang="es">Territorio (esadm)</rdfs:label>
         <rdfs:label xml:lang="en">Territory (esadm)</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"/>
     </rdf:Description>
+    <rdf:Description rdf:nodeID="genid15">
+        <rdfs:label xml:lang="es">Callejero (escjr)</rdfs:label>
+        <rdfs:label xml:lang="en">Street catalogue (escjr)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero"/>
+    </rdf:Description>
     <rdf:Description rdf:nodeID="genid16">
-        <rdfs:label xml:lang="en">Traffic (Ciudades Abiertas)</rdfs:label>
-        <rdfs:label xml:lang="es">Tráfico (Ciudades Abiertas)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
+        <rdfs:label xml:lang="es">Dirección Postal (esdir)</rdfs:label>
+        <rdfs:label xml:lang="en">Postal Address (esdir)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid17">
-        <rdfs:label xml:lang="es">Bicicleta Pública (Ciudades Abiertas)</rdfs:label>
-        <rdfs:label xml:lang="en">Public Bicycles (Ciudades Abiertas)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica"/>
+        <rdfs:label xml:lang="en">Regulated Zones (edintzone)</rdfs:label>
+        <rdfs:label xml:lang="es">Zonas Regulatorias (edintzone)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/zona-regulatoria"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid18">
         <rdfs:label xml:lang="en">GeoNames</rdfs:label>
@@ -148,9 +149,9 @@
         <vocab:vocabularyIRI rdf:resource="http://www.geonames.org/ontology"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid19">
-        <rdfs:label xml:lang="es">Dirección Postal (esdir)</rdfs:label>
-        <rdfs:label xml:lang="en">Postal Address (esdir)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal"/>
+        <rdfs:label xml:lang="en">Traffic (edinttraf)</rdfs:label>
+        <rdfs:label xml:lang="es">Tráfico (edinttraf)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/trafico"/>
     </rdf:Description>
     
 
@@ -241,6 +242,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/replaces -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/replaces"/>
     
 
 
@@ -448,38 +456,6 @@
 
     <owl:ObjectProperty rdf:about="http://schema.org/address">
         <rdfs:range rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo -->
-
-
-    <owl:ObjectProperty rdf:about="http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo"/>
-        <rdfs:range rdf:resource="http://www.opengis.net/ont/sf#Point"/>
-        <rdfs:comment xml:lang="es">Relación del tramo con el lugar donde finaliza el tramo.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Relationship of the section with the point where it ends.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
-        <rdfs:label xml:lang="es">Fin del Tramo</rdfs:label>
-        <rdfs:label xml:lang="en">Section end</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo -->
-
-
-    <owl:ObjectProperty rdf:about="http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo"/>
-        <rdfs:range rdf:resource="http://www.opengis.net/ont/sf#Point"/>
-        <rdfs:comment xml:lang="es">Relación del tramo con el lugar donde se inicia el tramo.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Relationship of the section with the point where it starts.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
-        <rdfs:label xml:lang="es">Inicio del Tramo</rdfs:label>
-        <rdfs:label xml:lang="en">Section start</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -837,6 +813,38 @@
     
 
 
+    <!-- https://edint.es/def/trafico#endOfSection -->
+
+
+    <owl:ObjectProperty rdf:about="https://edint.es/def/trafico#endOfSection">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://edint.es/def/trafico#StreetSection"/>
+        <rdfs:range rdf:resource="http://www.opengis.net/ont/sf#Point"/>
+        <rdfs:comment xml:lang="es">Relación del tramo con el lugar donde finaliza el tramo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Relationship of the section with the point where it ends.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://edint.es/def/trafico"/>
+        <rdfs:label xml:lang="en">end of section</rdfs:label>
+        <rdfs:label xml:lang="es">fin del tramo</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://edint.es/def/trafico#startOfSection -->
+
+
+    <owl:ObjectProperty rdf:about="https://edint.es/def/trafico#startOfSection">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://edint.es/def/trafico#StreetSection"/>
+        <rdfs:range rdf:resource="http://www.opengis.net/ont/sf#Point"/>
+        <rdfs:comment xml:lang="es">Relación del tramo con el lugar donde se inicia el tramo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Relationship of the section with the point where it starts.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://edint.es/def/trafico"/>
+        <rdfs:label xml:lang="es">inicio del tramo</rdfs:label>
+        <rdfs:label xml:lang="en">start of section</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://edint.es/def/zona-regulatoria/hasRegulatedZoneType -->
 
 
@@ -923,7 +931,7 @@
 
 
     <owl:DatatypeProperty rdf:about="http://schema.org/openingHours">
-        <rdfs:domain rdf:resource="https://edint.es/def/censo-locales#Facility"/>
+        <rdfs:domain rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="es">Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (&quot;,&quot;). Los rangos de días u horas se especifican con un guion (-).</rdfs:comment>
         <rdfs:comment xml:lang="en">The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas &apos;,&apos; separating each day. Day or time ranges are specified using a hyphen &apos;-&apos;.</rdfs:comment>
@@ -1034,25 +1042,25 @@
     
 
 
-    <!-- https://edint.es/def/censo-locales#numberOfPermitedChairs -->
+    <!-- https://edint.es/def/censo-locales#numberOfPermittedChairs -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermitedChairs">
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermittedChairs">
         <rdfs:comment xml:lang="es">Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza.</rdfs:comment>
         <rdfs:comment xml:lang="en">It captures the maximum number of chairs an entity, especially a terrace, can have.</rdfs:comment>
-        <rdfs:label xml:lang="en">number of permited chairs</rdfs:label>
+        <rdfs:label xml:lang="en">number of permitted chairs</rdfs:label>
         <rdfs:label xml:lang="es">número de sillas autorizadas</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
-    <!-- https://edint.es/def/censo-locales#numberOfPermitedTables -->
+    <!-- https://edint.es/def/censo-locales#numberOfPermittedTables -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermitedTables">
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/censo-locales#numberOfPermittedTables">
         <rdfs:comment xml:lang="es">Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza.</rdfs:comment>
         <rdfs:comment xml:lang="en">It captures the maximun number of tables an entity, especially a terrace, can have.</rdfs:comment>
-        <rdfs:label xml:lang="en">number of permited tables</rdfs:label>
+        <rdfs:label xml:lang="en">number of permitted tables</rdfs:label>
         <rdfs:label xml:lang="es">número de mesas autorizadas</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -1090,32 +1098,6 @@
         <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
         <rdfs:label xml:lang="en">Person</rdfs:label>
         <rdfs:label xml:lang="es">Persona</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta -->
-
-
-    <owl:Class rdf:about="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#Facility"/>
-        <rdfs:comment xml:lang="es">Lugar donde se puede tanto dejar como recoger las bicicletas. Está compuesto de anclajes</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica"/>
-        <rdfs:label xml:lang="es">Estación de bicicletas</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo -->
-
-
-    <owl:Class rdf:about="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">
-        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
-        <rdfs:comment xml:lang="en">Section/s of a Track defined by a starting and an ending Point.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
-        <rdfs:label xml:lang="en">Section of Track</rdfs:label>
-        <rdfs:label xml:lang="es">Tramo</rdfs:label>
     </owl:Class>
     
 
@@ -1305,11 +1287,18 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
     
 
 
+    <!-- http://xmlns.com/foaf/0.1/Organization -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    
+
+
     <!-- https://edint.es/def/aparcamiento#Parking -->
 
 
     <owl:Class rdf:about="https://edint.es/def/aparcamiento#Parking">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#Facility"/>
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:comment xml:lang="es">Aparcamiento para diferentes tipos de vehículo que incluye instalaciones o superficies de aparcamiento fuera de la vía pública o zonas de aparcamiento en la vía pública para residentes, no residentes o libres.</rdfs:comment>
         <rdfs:comment xml:lang="en">Parking for different types of vehicles, including off-street parking facilities or on-street parking zones for residents, non-residents, or free parking.</rdfs:comment>
         <rdfs:label xml:lang="es">Aparcamiento</rdfs:label>
@@ -1322,7 +1311,7 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
 
 
     <owl:Class rdf:about="https://edint.es/def/censo-locales#CommercialAggregation">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#Facility"/>
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:comment xml:lang="es">La integración de varios establecimientos o puntos de venta en un mismo espacio físico, como centros comerciales o mercados.</rdfs:comment>
         <rdfs:comment xml:lang="en">The integration of several establishments or points of sale in the same physical space, such as shopping centers or markets.</rdfs:comment>
         <rdfs:label xml:lang="es">Agrupación comercial</rdfs:label>
@@ -1355,37 +1344,11 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
 
 
     <owl:Class rdf:about="https://edint.es/def/censo-locales#CommercialSpace">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#Facility"/>
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:comment xml:lang="es">Lugar físico preparado para la venta de productos, prestación de servicios o atención al cliente, tales como tiendas, locales u oficinas.</rdfs:comment>
         <rdfs:comment>Physical place prepared for the sale of products, provision of services or customer service, such as stores or  offices.</rdfs:comment>
         <rdfs:label xml:lang="en">Commercial space</rdfs:label>
         <rdfs:label xml:lang="es">Espacio comercial</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://edint.es/def/censo-locales#Facility -->
-
-
-    <owl:Class rdf:about="https://edint.es/def/censo-locales#Facility">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#InfrastructureElement"/>
-        <rdfs:comment xml:lang="es">Hace referencia a edificios de servicios (públicos o privados), zonas de ocio, zonas comerciales o cualquier otro elemento  que afecte directamente a la movilidad, actuando como un foco de atracción de personas o vehículos.</rdfs:comment>
-        <rdfs:comment xml:lang="en">It refers to service buildings (public or private), leisure areas, commercial areas or any other element that directly affects mobility, acting as a focus of attraction for persons or vehicles.</rdfs:comment>
-        <rdfs:label xml:lang="es">Equipamiento</rdfs:label>
-        <rdfs:label xml:lang="en">Facility</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://edint.es/def/censo-locales#InfrastructureElement -->
-
-
-    <owl:Class rdf:about="https://edint.es/def/censo-locales#InfrastructureElement">
-        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
-        <rdfs:comment xml:lang="es">Representa el conjunto de todos los elementos de la infraestructura que generan movilidad y elementos urbanos tales como semáforos, señales viales, pilonas, etc.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc.</rdfs:comment>
-        <rdfs:label xml:lang="es">Elemento de la infraestructura</rdfs:label>
-        <rdfs:label xml:lang="en">Infrastructure element</rdfs:label>
     </owl:Class>
     
 
@@ -1406,7 +1369,7 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
 
 
     <owl:Class rdf:about="https://edint.es/def/censo-locales#Terrace">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#Facility"/>
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#Facility"/>
         <rdfs:comment xml:lang="en">An open area connected to a bar, restaurant, etc., and serving as an outdoor sitting area for clients</rdfs:comment>
         <rdfs:comment xml:lang="es">Terreno situado delante de un café, bar, restaurante, etcétera, acotado para que los clientes puedan sentarse al aire libre.</rdfs:comment>
         <rdfs:label xml:lang="en">Terrace</rdfs:label>
@@ -1419,11 +1382,65 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
 
 
     <owl:Class rdf:about="https://edint.es/def/censo-locales#UrbanElement">
-        <rdfs:subClassOf rdf:resource="https://edint.es/def/censo-locales#InfrastructureElement"/>
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#InfrastructureElement"/>
         <rdfs:comment xml:lang="es">Comprende el inventario de elementos urbanos tales como señales viales, semáforos, pilonas, etc.</rdfs:comment>
         <rdfs:comment xml:lang="en">It includes the inventory of urban elements such as road signs, traffic lights, bollards, etc.</rdfs:comment>
         <rdfs:label xml:lang="es">Elemento urbano</rdfs:label>
         <rdfs:label xml:lang="en">Urban element</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://edint.es/def/infraestructura#Facility -->
+
+
+    <owl:Class rdf:about="https://edint.es/def/infraestructura#Facility">
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#InfrastructureElement"/>
+        <rdfs:comment xml:lang="es">Hace referencia a edificios de servicios (públicos o privados), zonas de ocio, zonas comerciales o cualquier otro elemento  que afecte directamente a la movilidad, actuando como un foco de atracción de personas o vehículos.</rdfs:comment>
+        <rdfs:comment xml:lang="en">It refers to service buildings (public or private), leisure areas, commercial areas or any other element that directly affects mobility, acting as a focus of attraction for persons or vehicles.</rdfs:comment>
+        <rdfs:label xml:lang="es">Equipamiento</rdfs:label>
+        <rdfs:label xml:lang="en">Facility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://edint.es/def/infraestructura#InfrastructureElement -->
+
+
+    <owl:Class rdf:about="https://edint.es/def/infraestructura#InfrastructureElement">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment xml:lang="es">Representa el conjunto de todos los elementos de la infraestructura que generan movilidad y elementos urbanos tales como semáforos, señales viales, pilonas, etc.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc.</rdfs:comment>
+        <rdfs:label xml:lang="es">Elemento de la infraestructura</rdfs:label>
+        <rdfs:label xml:lang="en">Infrastructure element</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://edint.es/def/trafico#StreetSection -->
+
+
+    <owl:Class rdf:about="https://edint.es/def/trafico#StreetSection">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment xml:lang="en">Section/s defined by a starting and an ending point that can belong to one or more streets.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://edint.es/def/trafico"/>
+        <rdfs:label xml:lang="en">Street section</rdfs:label>
+        <rdfs:label xml:lang="es">Tramo</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://edint.es/def/vehiculos-compartidos#SharedVehicleStation -->
+
+
+    <owl:Class rdf:about="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation">
+        <rdfs:subClassOf rdf:resource="https://edint.es/def/infraestructura#Facility"/>
+        <rdfs:comment xml:lang="es">Lugar donde se puede tanto dejar como recoger los vehículos compartidos. Está compuesto de anclajes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Place where you can both leave and pick up a shared vehicle. It is composed of docks.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://edint.es/def/vehiculos-compartidos"/>
+        <rdfs:label xml:lang="es">Estación de vehículos compartidos</rdfs:label>
+        <rdfs:label xml:lang="en">Shared vehicle station</rdfs:label>
     </owl:Class>
     
 
@@ -1570,18 +1587,12 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
     
 
 
-    <!-- 
-    ///////////////////////////////////////////////////////////////////////////////////////
-    //
-    // Annotations
-    //
-    ///////////////////////////////////////////////////////////////////////////////////////
-     -->
+    <!-- https://oeg.fi.upm.es/ -->
 
 
-    <rdf:Description rdf:about="https://oeg.fi.upm.es/">
+    <owl:NamedIndividual rdf:about="https://oeg.fi.upm.es/">
         <foaf:name>Ontology Engineering Group, UPM</foaf:name>
-    </rdf:Description>
+    </owl:NamedIndividual>
 </rdf:RDF>
 
 

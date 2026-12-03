@@ -7,19 +7,19 @@
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/created> "2026-04-15"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-_:genid1 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" .
+_:genid1 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/creator> _:genid2 .
 _:genid2 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-_:genid2 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
+_:genid2 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/creator> _:genid3 .
 _:genid3 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-_:genid3 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" .
+_:genid3 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/creator> _:genid4 .
 _:genid4 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-_:genid4 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
+_:genid4 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/creator> _:genid5 .
 _:genid5 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-_:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
+_:genid5 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/description> "El propósito de esta ontología es proporcionar un vocabulario común para la representación de las entidades y los datos principales relacionados con los establecimientos comerciales de un municipio y sus licencias."@es .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/description> "The purpose of this ontology is to provide a common vocabulary for representing the main entities and data related to a municipality's commecial spaces and their permits."@en .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
@@ -29,6 +29,7 @@ _:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/censo-locales> <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial> .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/title> "EDINT Commercial Establishment Census Ontology"@en .
 <https://edint.es/def/censo-locales> <http://purl.org/dc/terms/title> "Ontología EDINT del Censo de Establecimientos Comerciales"@es .
 <https://edint.es/def/censo-locales> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintcom" .
@@ -45,57 +46,57 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#rdfxmlSerialization> "ontology.rdf" .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#turtleSerialization> "ontology.ttl" .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid7 .
-_:genid7 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/zona-regulatoria> .
-_:genid7 <http://www.w3.org/2000/01/rdf-schema#label> "Zonas Regulatorias (edintzone)"@es .
-_:genid7 <http://www.w3.org/2000/01/rdf-schema#label> "Regulated Zones (edintzone)"@en .
+_:genid7 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/vehiculos-compartidos> .
+_:genid7 <http://www.w3.org/2000/01/rdf-schema#label> "Vehículos compartidos (edintvehcom)"@es .
+_:genid7 <http://www.w3.org/2000/01/rdf-schema#label> "Shared vehicles (edintvehcom)"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid8 .
-_:genid8 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
-_:genid8 <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure (edintinf)"@en .
-_:genid8 <http://www.w3.org/2000/01/rdf-schema#label> "Infraestructura (edintinf)"@es .
+_:genid8 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/2006/time> .
+_:genid8 <http://www.w3.org/2000/01/rdf-schema#label> "OWL-Time"@es .
+_:genid8 <http://www.w3.org/2000/01/rdf-schema#label> "OWL-Time"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid9 .
-_:genid9 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/geosparql> .
-_:genid9 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@es .
-_:genid9 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@en .
+_:genid9 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/sf> .
+_:genid9 <http://www.w3.org/2000/01/rdf-schema#label> "OGC Simple Features"@es .
+_:genid9 <http://www.w3.org/2000/01/rdf-schema#label> "OGC Simple Features"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid10 .
-_:genid10 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/aparcamiento> .
-_:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "Parking (edintapar)"@en .
-_:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "Aparcamiento (edintapar)"@es .
+_:genid10 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://datos.ign.es/def/geo_core> .
+_:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "geo_core (IGN)"@es .
+_:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "geo_core (IGN)"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid11 .
-_:genid11 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://datos.ign.es/def/geo_core> .
-_:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "geo_core (IGN)"@es .
-_:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "geo_core (IGN)"@en .
+_:genid11 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/aparcamiento> .
+_:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "Parking (edintapar)"@en .
+_:genid11 <http://www.w3.org/2000/01/rdf-schema#label> "Aparcamiento (edintapar)"@es .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid12 .
-_:genid12 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/2006/time> .
-_:genid12 <http://www.w3.org/2000/01/rdf-schema#label> "OWL-Time"@es .
-_:genid12 <http://www.w3.org/2000/01/rdf-schema#label> "OWL-Time"@en .
+_:genid12 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
+_:genid12 <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure (edintinf)"@en .
+_:genid12 <http://www.w3.org/2000/01/rdf-schema#label> "Infraestructura (edintinf)"@es .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid13 .
-_:genid13 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/sf> .
-_:genid13 <http://www.w3.org/2000/01/rdf-schema#label> "OGC Simple Features"@es .
-_:genid13 <http://www.w3.org/2000/01/rdf-schema#label> "OGC Simple Features"@en .
+_:genid13 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/geosparql> .
+_:genid13 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@es .
+_:genid13 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid14 .
-_:genid14 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero> .
-_:genid14 <http://www.w3.org/2000/01/rdf-schema#label> "Street catalogue (escjr)"@en .
-_:genid14 <http://www.w3.org/2000/01/rdf-schema#label> "Callejero (escjr)"@es .
+_:genid14 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
+_:genid14 <http://www.w3.org/2000/01/rdf-schema#label> "Territory (esadm)"@en .
+_:genid14 <http://www.w3.org/2000/01/rdf-schema#label> "Territorio (esadm)"@es .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid15 .
-_:genid15 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
-_:genid15 <http://www.w3.org/2000/01/rdf-schema#label> "Territory (esadm)"@en .
-_:genid15 <http://www.w3.org/2000/01/rdf-schema#label> "Territorio (esadm)"@es .
+_:genid15 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero> .
+_:genid15 <http://www.w3.org/2000/01/rdf-schema#label> "Street catalogue (escjr)"@en .
+_:genid15 <http://www.w3.org/2000/01/rdf-schema#label> "Callejero (escjr)"@es .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid16 .
-_:genid16 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
-_:genid16 <http://www.w3.org/2000/01/rdf-schema#label> "Tráfico (Ciudades Abiertas)"@es .
-_:genid16 <http://www.w3.org/2000/01/rdf-schema#label> "Traffic (Ciudades Abiertas)"@en .
+_:genid16 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal> .
+_:genid16 <http://www.w3.org/2000/01/rdf-schema#label> "Postal Address (esdir)"@en .
+_:genid16 <http://www.w3.org/2000/01/rdf-schema#label> "Dirección Postal (esdir)"@es .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid17 .
-_:genid17 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> .
-_:genid17 <http://www.w3.org/2000/01/rdf-schema#label> "Public Bicycles (Ciudades Abiertas)"@en .
-_:genid17 <http://www.w3.org/2000/01/rdf-schema#label> "Bicicleta Pública (Ciudades Abiertas)"@es .
+_:genid17 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/zona-regulatoria> .
+_:genid17 <http://www.w3.org/2000/01/rdf-schema#label> "Zonas Regulatorias (edintzone)"@es .
+_:genid17 <http://www.w3.org/2000/01/rdf-schema#label> "Regulated Zones (edintzone)"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid18 .
 _:genid18 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.geonames.org/ontology> .
 _:genid18 <http://www.w3.org/2000/01/rdf-schema#label> "GeoNames"@es .
 _:genid18 <http://www.w3.org/2000/01/rdf-schema#label> "GeoNames"@en .
 <https://edint.es/def/censo-locales> <https://w3id.org/widoco/vocab#vocabularyLabel> _:genid19 .
-_:genid19 <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal> .
-_:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Postal Address (esdir)"@en .
-_:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Dirección Postal (esdir)"@es .
+_:genid19 <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/trafico> .
+_:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Tráfico (edinttraf)"@es .
+_:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Traffic (edinttraf)"@en .
 # 
 # 
 # #################################################################
@@ -137,6 +138,9 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Dirección Postal (esdir
 # 
 # http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -234,28 +238,6 @@ _:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "Dirección Postal (esdir
 # http://schema.org/address
 <http://schema.org/address> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://schema.org/address> <http://www.w3.org/2000/01/rdf-schema#range> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> .
-# 
-# http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#domain> <http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/sf#Point> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Relación del tramo con el lugar donde finaliza el tramo."@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship of the section with the point where it ends."@en .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#label> "Fin del Tramo"@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo> <http://www.w3.org/2000/01/rdf-schema#label> "Section end"@en .
-# 
-# http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#domain> <http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/sf#Point> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Relación del tramo con el lugar donde se inicia el tramo."@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship of the section with the point where it starts."@en .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#label> "Inicio del Tramo"@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo> <http://www.w3.org/2000/01/rdf-schema#label> "Section start"@en .
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -501,6 +483,28 @@ _:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/
 _:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://edint.es/def/infraestructura#hasInfrastructureType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://edint.es/def/infraestructura#> .
 # 
+# https://edint.es/def/trafico#endOfSection
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/trafico#StreetSection> .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/sf#Point> .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Relación del tramo con el lugar donde finaliza el tramo."@es .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship of the section with the point where it ends."@en .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://edint.es/def/trafico> .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#label> "end of section"@en .
+<https://edint.es/def/trafico#endOfSection> <http://www.w3.org/2000/01/rdf-schema#label> "fin del tramo"@es .
+# 
+# https://edint.es/def/trafico#startOfSection
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/trafico#StreetSection> .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/sf#Point> .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Relación del tramo con el lugar donde se inicia el tramo."@es .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship of the section with the point where it starts."@en .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://edint.es/def/trafico> .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#label> "inicio del tramo"@es .
+<https://edint.es/def/trafico#startOfSection> <http://www.w3.org/2000/01/rdf-schema#label> "start of section"@en .
+# 
 # https://edint.es/def/zona-regulatoria/hasRegulatedZoneType
 <https://edint.es/def/zona-regulatoria/hasRegulatedZoneType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://edint.es/def/zona-regulatoria/hasRegulatedZoneType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/zona-regulatoria#RegulatedZone> .
@@ -558,7 +562,7 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 # 
 # http://schema.org/openingHours
 <http://schema.org/openingHours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/censo-locales#Facility> .
+<http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/infraestructura#Facility> .
 <http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es .
 <http://schema.org/openingHours> <http://www.w3.org/2000/01/rdf-schema#comment> "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en .
@@ -631,19 +635,19 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/censo-locales#maintenanceDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de mantenimiento"@es .
 <https://edint.es/def/censo-locales#maintenanceDate> <http://www.w3.org/2000/01/rdf-schema#label> "maintenance date"@en .
 # 
-# https://edint.es/def/censo-locales#numberOfPermitedChairs
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximum number of chairs an entity, especially a terrace, can have."@en .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "number of permited chairs"@en .
-<https://edint.es/def/censo-locales#numberOfPermitedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "número de sillas autorizadas"@es .
+# https://edint.es/def/censo-locales#numberOfPermittedChairs
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de sillas que puede tener una entidad, principalmente una terraza."@es .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximum number of chairs an entity, especially a terrace, can have."@en .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "number of permitted chairs"@en .
+<https://edint.es/def/censo-locales#numberOfPermittedChairs> <http://www.w3.org/2000/01/rdf-schema#label> "número de sillas autorizadas"@es .
 # 
-# https://edint.es/def/censo-locales#numberOfPermitedTables
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximun number of tables an entity, especially a terrace, can have."@en .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#label> "number of permited tables"@en .
-<https://edint.es/def/censo-locales#numberOfPermitedTables> <http://www.w3.org/2000/01/rdf-schema#label> "número de mesas autorizadas"@es .
+# https://edint.es/def/censo-locales#numberOfPermittedTables
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "Indica el número máximo de mesas que puede tener una entidad, principalmente una terraza."@es .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#comment> "It captures the maximun number of tables an entity, especially a terrace, can have."@en .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#label> "number of permitted tables"@en .
+<https://edint.es/def/censo-locales#numberOfPermittedTables> <http://www.w3.org/2000/01/rdf-schema#label> "número de mesas autorizadas"@es .
 # 
 # https://edint.es/def/censo-locales#public
 <https://edint.es/def/censo-locales#public> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -667,22 +671,6 @@ _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
 <http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person"@en .
 <http://schema.org/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Persona"@es .
-# 
-# http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta
-<http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#Facility> .
-<http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> <http://www.w3.org/2000/01/rdf-schema#comment> "Lugar donde se puede tanto dejar como recoger las bicicletas. Está compuesto de anclajes"@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> .
-<http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta> <http://www.w3.org/2000/01/rdf-schema#label> "Estación de bicicletas"@es .
-# 
-# http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Section/s of a Track defined by a starting and an ending Point."@en .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#comment> "Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías"@es .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#label> "Section of Track"@en .
-<http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo> <http://www.w3.org/2000/01/rdf-schema#label> "Tramo"@es .
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -783,9 +771,12 @@ _:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/2004/02/skos/core#> .
 # 
+# http://xmlns.com/foaf/0.1/Organization
+<http://xmlns.com/foaf/0.1/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
 # https://edint.es/def/aparcamiento#Parking
 <https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#Facility> .
+<https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#Facility> .
 <https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/2000/01/rdf-schema#comment> "Aparcamiento para diferentes tipos de vehículo que incluye instalaciones o superficies de aparcamiento fuera de la vía pública o zonas de aparcamiento en la vía pública para residentes, no residentes o libres."@es .
 <https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/2000/01/rdf-schema#comment> "Parking for different types of vehicles, including off-street parking facilities or on-street parking zones for residents, non-residents, or free parking."@en .
 <https://edint.es/def/aparcamiento#Parking> <http://www.w3.org/2000/01/rdf-schema#label> "Aparcamiento"@es .
@@ -793,7 +784,7 @@ _:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://edint.es/def/censo-locales#CommercialAggregation
 <https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#Facility> .
+<https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#Facility> .
 <https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/2000/01/rdf-schema#comment> "La integración de varios establecimientos o puntos de venta en un mismo espacio físico, como centros comerciales o mercados."@es .
 <https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/2000/01/rdf-schema#comment> "The integration of several establishments or points of sale in the same physical space, such as shopping centers or markets."@en .
 <https://edint.es/def/censo-locales#CommercialAggregation> <http://www.w3.org/2000/01/rdf-schema#label> "Agrupación comercial"@es .
@@ -817,27 +808,11 @@ _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://edint.es/def/censo-locales#CommercialSpace
 <https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#Facility> .
+<https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#Facility> .
 <https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#comment> "Lugar físico preparado para la venta de productos, prestación de servicios o atención al cliente, tales como tiendas, locales u oficinas."@es .
 <https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#comment> "Physical place prepared for the sale of products, provision of services or customer service, such as stores or  offices." .
 <https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#label> "Commercial space"@en .
 <https://edint.es/def/censo-locales#CommercialSpace> <http://www.w3.org/2000/01/rdf-schema#label> "Espacio comercial"@es .
-# 
-# https://edint.es/def/censo-locales#Facility
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#InfrastructureElement> .
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/2000/01/rdf-schema#comment> "Hace referencia a edificios de servicios (públicos o privados), zonas de ocio, zonas comerciales o cualquier otro elemento  que afecte directamente a la movilidad, actuando como un foco de atracción de personas o vehículos."@es .
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/2000/01/rdf-schema#comment> "It refers to service buildings (public or private), leisure areas, commercial areas or any other element that directly affects mobility, acting as a focus of attraction for persons or vehicles."@en .
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/2000/01/rdf-schema#label> "Equipamiento"@es .
-<https://edint.es/def/censo-locales#Facility> <http://www.w3.org/2000/01/rdf-schema#label> "Facility"@en .
-# 
-# https://edint.es/def/censo-locales#InfrastructureElement
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Representa el conjunto de todos los elementos de la infraestructura que generan movilidad y elementos urbanos tales como semáforos, señales viales, pilonas, etc."@es .
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc."@en .
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#label> "Elemento de la infraestructura"@es .
-<https://edint.es/def/censo-locales#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure element"@en .
 # 
 # https://edint.es/def/censo-locales#Permit
 <https://edint.es/def/censo-locales#Permit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -848,7 +823,7 @@ _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://edint.es/def/censo-locales#Terrace
 <https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#Facility> .
+<https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#Facility> .
 <https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/2000/01/rdf-schema#comment> "An open area connected to a bar, restaurant, etc., and serving as an outdoor sitting area for clients"@en .
 <https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/2000/01/rdf-schema#comment> "Terreno situado delante de un café, bar, restaurante, etcétera, acotado para que los clientes puedan sentarse al aire libre."@es .
 <https://edint.es/def/censo-locales#Terrace> <http://www.w3.org/2000/01/rdf-schema#label> "Terrace"@en .
@@ -856,11 +831,45 @@ _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://edint.es/def/censo-locales#UrbanElement
 <https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/censo-locales#InfrastructureElement> .
+<https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#InfrastructureElement> .
 <https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Comprende el inventario de elementos urbanos tales como señales viales, semáforos, pilonas, etc."@es .
 <https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#comment> "It includes the inventory of urban elements such as road signs, traffic lights, bollards, etc."@en .
 <https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#label> "Elemento urbano"@es .
 <https://edint.es/def/censo-locales#UrbanElement> <http://www.w3.org/2000/01/rdf-schema#label> "Urban element"@en .
+# 
+# https://edint.es/def/infraestructura#Facility
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#InfrastructureElement> .
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/2000/01/rdf-schema#comment> "Hace referencia a edificios de servicios (públicos o privados), zonas de ocio, zonas comerciales o cualquier otro elemento  que afecte directamente a la movilidad, actuando como un foco de atracción de personas o vehículos."@es .
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/2000/01/rdf-schema#comment> "It refers to service buildings (public or private), leisure areas, commercial areas or any other element that directly affects mobility, acting as a focus of attraction for persons or vehicles."@en .
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/2000/01/rdf-schema#label> "Equipamiento"@es .
+<https://edint.es/def/infraestructura#Facility> <http://www.w3.org/2000/01/rdf-schema#label> "Facility"@en .
+# 
+# https://edint.es/def/infraestructura#InfrastructureElement
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Representa el conjunto de todos los elementos de la infraestructura que generan movilidad y elementos urbanos tales como semáforos, señales viales, pilonas, etc."@es .
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc."@en .
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#label> "Elemento de la infraestructura"@es .
+<https://edint.es/def/infraestructura#InfrastructureElement> <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure element"@en .
+# 
+# https://edint.es/def/trafico#StreetSection
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Section/s defined by a starting and an ending point that can belong to one or more streets."@en .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#comment> "Tramo definido por un punto de inicio y fin que puede pertenecer a una o más vías."@es .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://edint.es/def/trafico> .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#label> "Street section"@en .
+<https://edint.es/def/trafico#StreetSection> <http://www.w3.org/2000/01/rdf-schema#label> "Tramo"@es .
+# 
+# https://edint.es/def/vehiculos-compartidos#SharedVehicleStation
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://edint.es/def/infraestructura#Facility> .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#comment> "Lugar donde se puede tanto dejar como recoger los vehículos compartidos. Está compuesto de anclajes."@es .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#comment> "Place where you can both leave and pick up a shared vehicle. It is composed of docks."@en .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://edint.es/def/vehiculos-compartidos> .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#label> "Estación de vehículos compartidos"@es .
+<https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> <http://www.w3.org/2000/01/rdf-schema#label> "Shared vehicle station"@en .
 # 
 # https://edint.es/def/zona-regulatoria#RegulatedZone
 <https://edint.es/def/zona-regulatoria#RegulatedZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -938,15 +947,8 @@ _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://edint.es/kos/TerracePeriod> <http://www.w3.org/2000/01/rdf-schema#label> "Periodo de funcionamiento de la terraza"@es .
 <https://edint.es/kos/TerracePeriod> <http://www.w3.org/2000/01/rdf-schema#label> "Terrace period"@en .
 # 
-# 
-# 
-# #################################################################
-# #
-# #    Annotations
-# #
-# #################################################################
-# 
-# 
+# https://oeg.fi.upm.es/
+<https://oeg.fi.upm.es/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://oeg.fi.upm.es/> <http://xmlns.com/foaf/0.1/name> "Ontology Engineering Group, UPM" .
 # 
 # Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

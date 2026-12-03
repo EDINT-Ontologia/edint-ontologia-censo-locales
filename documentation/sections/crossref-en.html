@@ -13,11 +13,10 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme" title="http://www.w3.org/2004/02/skos/core#ConceptScheme"> <span>Concept Scheme</span> </a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal">Dirección postal</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito">Distrito</a></li>
-  <li><a href="#http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta" title="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta">Estación de bicicletas</a></li>
-  <li><a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a></li>
+  <li><a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a></li>
   <li><a href="#http://www.opengis.net/ont/geosparql#Feature" title="http://www.opengis.net/ont/geosparql#Feature">Feature</a></li>
   <li><a href="#http://www.opengis.net/ont/geosparql#Geometry" title="http://www.opengis.net/ont/geosparql#Geometry">Geometry</a></li>
-  <li><a href="#InfrastructureElement" title="https://edint.es/def/censo-locales#InfrastructureElement">Infrastructure element</a></li>
+  <li><a href="#https://edint.es/def/infraestructura#InfrastructureElement" title="https://edint.es/def/infraestructura#InfrastructureElement">Infrastructure element</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio">Municipio</a></li>
   <li><a href="#https://schema.org/Organization" title="https://schema.org/Organization">Organization</a></li>
   <li><a href="#https://edint.es/def/aparcamiento#Parking" title="https://edint.es/def/aparcamiento#Parking">Parking</a></li>
@@ -27,7 +26,8 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Portal" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Portal">Portal</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia">Provincia</a></li>
   <li><a href="#https://edint.es/def/zona-regulatoria#RegulatedZone" title="https://edint.es/def/zona-regulatoria#RegulatedZone"> <span>Regulated Zone</span> </a></li>
-  <li><a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">Section of Track</a></li>
+  <li><a href="#https://edint.es/def/vehiculos-compartidos#SharedVehicleStation" title="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation">Shared vehicle station</a></li>
+  <li><a href="#https://edint.es/def/trafico#StreetSection" title="https://edint.es/def/trafico#StreetSection">Street section</a></li>
   <li><a href="#Terrace" title="https://edint.es/def/censo-locales#Terrace">Terrace</a></li>
   <li><a href="#UrbanElement" title="https://edint.es/def/censo-locales#UrbanElement">Urban element</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Via" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Via">Vía</a></li>
@@ -98,7 +98,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in range of</dt>
    <dd>
@@ -128,7 +128,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -200,39 +200,20 @@ This section provides details for each class and property defined by Commercial 
    </dd>
   </dl>
  </div>
- <div class="entity" id="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta">
-  <h3>Estación de bicicletas<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta</p>
-  <div class="comment">
-   <span class="markdown">Lugar donde se puede tanto dejar como recoger las bicicletas. Está compuesto de anclajes</span>
-  </div>
-  <dl class="definedBy">
-   <dt>Is defined by</dt>
-   <dd>
-    <a href="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica">http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica</a>
-   </dd>
-  </dl>
-  <dl class="description">
-   <dt>has super-classes</dt>
-   <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="Facility">
+ <div class="entity" id="https://edint.es/def/infraestructura#Facility">
   <h3>Facility<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#Facility</p>
+  <p><strong>IRI:</strong> https://edint.es/def/infraestructura#Facility</p>
   <div class="comment">
    <span class="markdown">It refers to service buildings (public or private), leisure areas, commercial areas or any other element that directly affects mobility, acting as a focus of attraction for persons or vehicles.</span>
   </div>
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#InfrastructureElement" title="https://edint.es/def/censo-locales#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#InfrastructureElement" title="https://edint.es/def/infraestructura#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>has sub-classes</dt>
    <dd>
-    <a href="#CommercialAggregation" title="https://edint.es/def/censo-locales#CommercialAggregation">Commercial Aggregation</a> <sup class="type-c" title="class">c</sup>, <a href="#CommercialSpace" title="https://edint.es/def/censo-locales#CommercialSpace">Commercial space</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta" title="http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#EstacionBicicleta">Estación de bicicletas</a> <sup class="type-c" title="class">c</sup>, <a href="#https://edint.es/def/aparcamiento#Parking" title="https://edint.es/def/aparcamiento#Parking">Parking</a> <sup class="type-c" title="class">c</sup>, <a href="#Terrace" title="https://edint.es/def/censo-locales#Terrace">Terrace</a> <sup class="type-c" title="class">c</sup>
+    <a href="#CommercialAggregation" title="https://edint.es/def/censo-locales#CommercialAggregation">Commercial Aggregation</a> <sup class="type-c" title="class">c</sup>, <a href="#CommercialSpace" title="https://edint.es/def/censo-locales#CommercialSpace">Commercial space</a> <sup class="type-c" title="class">c</sup>, <a href="#https://edint.es/def/aparcamiento#Parking" title="https://edint.es/def/aparcamiento#Parking">Parking</a> <sup class="type-c" title="class">c</sup>, <a href="#https://edint.es/def/vehiculos-compartidos#SharedVehicleStation" title="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation">Shared vehicle station</a> <sup class="type-c" title="class">c</sup>, <a href="#Terrace" title="https://edint.es/def/censo-locales#Terrace">Terrace</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -255,7 +236,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has sub-classes</dt>
    <dd>
-    <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia">Autonomía</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio">Barrio</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito">Distrito</a> <sup class="type-c" title="class">c</sup>, <a href="#InfrastructureElement" title="https://edint.es/def/censo-locales#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio">Municipio</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia">Provincia</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">Section of Track</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia">Autonomía</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio">Barrio</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito">Distrito</a> <sup class="type-c" title="class">c</sup>, <a href="#https://edint.es/def/infraestructura#InfrastructureElement" title="https://edint.es/def/infraestructura#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio">Municipio</a> <sup class="type-c" title="class">c</sup>, <a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Provincia">Provincia</a> <sup class="type-c" title="class">c</sup>, <a href="#https://edint.es/def/trafico#StreetSection" title="https://edint.es/def/trafico#StreetSection">Street section</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -283,9 +264,9 @@ This section provides details for each class and property defined by Commercial 
    </dd>
   </dl>
  </div>
- <div class="entity" id="InfrastructureElement">
+ <div class="entity" id="https://edint.es/def/infraestructura#InfrastructureElement">
   <h3>Infrastructure element<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#InfrastructureElement</p>
+  <p><strong>IRI:</strong> https://edint.es/def/infraestructura#InfrastructureElement</p>
   <div class="comment">
    <span class="markdown">Represents the set of all infrastructure elements that generate mobility and urban elements such as traffic lights, road signs, bollards, etc.</span>
   </div>
@@ -296,7 +277,7 @@ This section provides details for each class and property defined by Commercial 
    </dd>
    <dt>has sub-classes</dt>
    <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>, <a href="#UrbanElement" title="https://edint.es/def/censo-locales#UrbanElement">Urban element</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>, <a href="#UrbanElement" title="https://edint.es/def/censo-locales#UrbanElement">Urban element</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -343,7 +324,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -380,7 +361,7 @@ This section provides details for each class and property defined by Commercial 
    </dd>
    <dt>is in range of</dt>
    <dd>
-    <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo">Section end</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo">Section start</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://edint.es/def/trafico#endOfSection" title="https://edint.es/def/trafico#endOfSection">end of section</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/trafico#startOfSection" title="https://edint.es/def/trafico#startOfSection">start of section</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -446,16 +427,35 @@ This section provides details for each class and property defined by Commercial 
    </dd>
   </dl>
  </div>
- <div class="entity" id="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">
-  <h3>Section of Track<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo</p>
+ <div class="entity" id="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation">
+  <h3>Shared vehicle station<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/vehiculos-compartidos#SharedVehicleStation</p>
   <div class="comment">
-   <span class="markdown">Section/s of a Track defined by a starting and an ending Point.</span>
+   <span class="markdown">Place where you can both leave and pick up a shared vehicle. It is composed of docks.</span>
   </div>
   <dl class="definedBy">
    <dt>Is defined by</dt>
    <dd>
-    <a href="http://vocab.ciudadesabiertas.es/def/transporte/trafico">http://vocab.ciudadesabiertas.es/def/transporte/trafico</a>
+    <a href="https://edint.es/def/vehiculos-compartidos">https://edint.es/def/vehiculos-compartidos</a>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://edint.es/def/trafico#StreetSection">
+  <h3>Street section<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/trafico#StreetSection</p>
+  <div class="comment">
+   <span class="markdown">Section/s defined by a starting and an ending point that can belong to one or more streets.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>Is defined by</dt>
+   <dd>
+    <a href="https://edint.es/def/trafico">https://edint.es/def/trafico</a>
    </dd>
   </dl>
   <dl class="description">
@@ -465,7 +465,7 @@ This section provides details for each class and property defined by Commercial 
    </dd>
    <dt>is in domain of</dt>
    <dd>
-    <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo">Section end</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo">Section start</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://edint.es/def/trafico#endOfSection" title="https://edint.es/def/trafico#endOfSection">end of section</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://edint.es/def/trafico#startOfSection" title="https://edint.es/def/trafico#startOfSection">start of section</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -478,7 +478,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in range of</dt>
    <dd>
@@ -495,7 +495,7 @@ This section provides details for each class and property defined by Commercial 
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#InfrastructureElement" title="https://edint.es/def/censo-locales#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://edint.es/def/infraestructura#InfrastructureElement" title="https://edint.es/def/infraestructura#InfrastructureElement">Infrastructure element</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -538,6 +538,7 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#belongsToCommercialAggregation" title="https://edint.es/def/censo-locales#belongsToCommercialAggregation">belongs to commercial aggregation</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#contienePortal" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#contienePortal">contiene portal</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#contieneVia" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#contieneVia">contiene vía</a></li>
+  <li><a href="#https://edint.es/def/trafico#endOfSection" title="https://edint.es/def/trafico#endOfSection">end of section</a></li>
   <li><a href="#http://www.w3.org/2006/time#hasBeginning" title="http://www.w3.org/2006/time#hasBeginning">has beginning</a></li>
   <li><a href="#hasCNAECode" title="https://edint.es/def/censo-locales#hasCNAECode">has CNAE code</a></li>
   <li><a href="#hasCommercialPermitStatus" title="https://edint.es/def/censo-locales#hasCommercialPermitStatus">has commercial permit status</a></li>
@@ -554,8 +555,7 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#issuedTo" title="https://edint.es/def/censo-locales#issuedTo">issued to</a></li>
   <li><a href="#locatedInZone" title="https://edint.es/def/censo-locales#locatedInZone">located in zone</a></li>
   <li><a href="#http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#municipio">pertenece a municipio</a></li>
-  <li><a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo">Section end</a></li>
-  <li><a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo">Section start</a></li>
+  <li><a href="#https://edint.es/def/trafico#startOfSection" title="https://edint.es/def/trafico#startOfSection">start of section</a></li>
   <li><a href="#usesSpace" title="https://edint.es/def/censo-locales#usesSpace">uses space</a></li>
  </ul>
  <div class="entity" id="http://schema.org/address">
@@ -634,6 +634,32 @@ This section provides details for each class and property defined by Commercial 
     <dt>has range</dt>
     <dd>
      <a href="#http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Via" title="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero#Via">Vía</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://edint.es/def/trafico#endOfSection">
+  <h3>end of section<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/trafico#endOfSection</p>
+  <div class="comment">
+   <span class="markdown">Relationship of the section with the point where it ends.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>Is defined by</dt>
+   <dd>
+    <a href="https://edint.es/def/trafico">https://edint.es/def/trafico</a>
+   </dd>
+  </dl>
+  <div class="description">
+   <p><strong>has characteristics: </strong> functional</p>
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://edint.es/def/trafico#StreetSection" title="https://edint.es/def/trafico#StreetSection">Street section</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#http://www.opengis.net/ont/sf#Point" title="http://www.opengis.net/ont/sf#Point">Point</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -898,42 +924,16 @@ This section provides details for each class and property defined by Commercial 
    </dl>
   </div>
  </div>
- <div class="entity" id="http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo">
-  <h3>Section end<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://vocab.ciudadesabiertas.es/def/transporte/trafico#finTramo</p>
-  <div class="comment">
-   <span class="markdown">Relationship of the section with the point where it ends.</span>
-  </div>
-  <dl class="definedBy">
-   <dt>Is defined by</dt>
-   <dd>
-    <a href="http://vocab.ciudadesabiertas.es/def/transporte/trafico">http://vocab.ciudadesabiertas.es/def/transporte/trafico</a>
-   </dd>
-  </dl>
-  <div class="description">
-   <p><strong>has characteristics: </strong> functional</p>
-   <dl>
-    <dt>has domain</dt>
-    <dd>
-     <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">Section of Track</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>has range</dt>
-    <dd>
-     <a href="#http://www.opengis.net/ont/sf#Point" title="http://www.opengis.net/ont/sf#Point">Point</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
- </div>
- <div class="entity" id="http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo">
-  <h3>Section start<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://vocab.ciudadesabiertas.es/def/transporte/trafico#inicioTramo</p>
+ <div class="entity" id="https://edint.es/def/trafico#startOfSection">
+  <h3>start of section<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/trafico#startOfSection</p>
   <div class="comment">
    <span class="markdown">Relationship of the section with the point where it starts.</span>
   </div>
   <dl class="definedBy">
    <dt>Is defined by</dt>
    <dd>
-    <a href="http://vocab.ciudadesabiertas.es/def/transporte/trafico">http://vocab.ciudadesabiertas.es/def/transporte/trafico</a>
+    <a href="https://edint.es/def/trafico">https://edint.es/def/trafico</a>
    </dd>
   </dl>
   <div class="description">
@@ -941,7 +941,7 @@ This section provides details for each class and property defined by Commercial 
    <dl>
     <dt>has domain</dt>
     <dd>
-     <a href="#http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo" title="http://vocab.ciudadesabiertas.es/def/transporte/trafico#Tramo">Section of Track</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://edint.es/def/trafico#StreetSection" title="https://edint.es/def/trafico#StreetSection">Street section</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>has range</dt>
     <dd>
@@ -968,8 +968,8 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#installationDate" title="https://edint.es/def/censo-locales#installationDate">installation date</a></li>
   <li><a href="#maintenanceDate" title="https://edint.es/def/censo-locales#maintenanceDate">maintenance date</a></li>
   <li><a href="#http://schema.org/maximumAttendeeCapacity" title="http://schema.org/maximumAttendeeCapacity"> <span>maximum Attendee Capacity</span> </a></li>
-  <li><a href="#numberOfPermitedChairs" title="https://edint.es/def/censo-locales#numberOfPermitedChairs">number of permited chairs</a></li>
-  <li><a href="#numberOfPermitedTables" title="https://edint.es/def/censo-locales#numberOfPermitedTables">number of permited tables</a></li>
+  <li><a href="#numberOfPermittedChairs" title="https://edint.es/def/censo-locales#numberOfPermittedChairs">number of permitted chairs</a></li>
+  <li><a href="#numberOfPermittedTables" title="https://edint.es/def/censo-locales#numberOfPermittedTables">number of permitted tables</a></li>
   <li><a href="#http://schema.org/openingHours" title="http://schema.org/openingHours">opening hours</a></li>
   <li><a href="#public" title="https://edint.es/def/censo-locales#public">public</a></li>
   <li><a href="#http://schema.org/startDate" title="http://schema.org/startDate">start date</a></li>
@@ -1107,16 +1107,16 @@ This section provides details for each class and property defined by Commercial 
    </dd>
   </dl>
  </div>
- <div class="entity" id="numberOfPermitedChairs">
-  <h3>number of permited chairs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#numberOfPermitedChairs</p>
+ <div class="entity" id="numberOfPermittedChairs">
+  <h3>number of permitted chairs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#numberOfPermittedChairs</p>
   <div class="comment">
    <span class="markdown">It captures the maximum number of chairs an entity, especially a terrace, can have.</span>
   </div>
  </div>
- <div class="entity" id="numberOfPermitedTables">
-  <h3>number of permited tables<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#numberOfPermitedTables</p>
+ <div class="entity" id="numberOfPermittedTables">
+  <h3>number of permitted tables<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/censo-locales#numberOfPermittedTables</p>
   <div class="comment">
    <span class="markdown">It captures the maximun number of tables an entity, especially a terrace, can have.</span>
   </div>
@@ -1137,7 +1137,7 @@ This section provides details for each class and property defined by Commercial 
    <dl>
     <dt>has domain</dt>
     <dd>
-     <a href="#Facility" title="https://edint.es/def/censo-locales#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://edint.es/def/infraestructura#Facility" title="https://edint.es/def/infraestructura#Facility">Facility</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>has range</dt>
     <dd>
@@ -1240,6 +1240,7 @@ This section provides details for each class and property defined by Commercial 
   <li><a href="#https://edint.es/kos/CommercialPermitStatus" title="https://edint.es/kos/CommercialPermitStatus">Commercial permit status</a></li>
   <li><a href="#https://edint.es/kos/CommercialPermitType" title="https://edint.es/kos/CommercialPermitType">Commercial permit type</a></li>
   <li><a href="#https://edint.es/kos/CommercialSpaceStatus" title="https://edint.es/kos/CommercialSpaceStatus">Commercial space status</a></li>
+  <li><a href="#https://oeg.fi.upm.es/" title="https://oeg.fi.upm.es/"> <span>https://oeg.fi.upm.es/</span> </a></li>
   <li><a href="#https://edint.es/kos/IAE" title="https://edint.es/kos/IAE">IAE</a></li>
   <li><a href="#https://edint.es/kos/InfrastructureType" title="https://edint.es/kos/InfrastructureType">Infrastructure type</a></li>
   <li><a href="#https://edint.es/def/zona-regulatoria#RegulatedZoneType" title="https://edint.es/def/zona-regulatoria#RegulatedZoneType"> <span>Regulated Zone Type</span> </a></li>
@@ -1294,6 +1295,10 @@ This section provides details for each class and property defined by Commercial 
     <a href="#http://www.w3.org/2004/02/skos/core#ConceptScheme" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
+ </div>
+ <div class="entity" id="https://oeg.fi.upm.es/">
+  <h3>https://oeg.fi.upm.es/<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://oeg.fi.upm.es/</p>
  </div>
  <div class="entity" id="https://edint.es/kos/IAE">
   <h3>IAE<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
